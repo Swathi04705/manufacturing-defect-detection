@@ -24,6 +24,28 @@ Developed and evaluated on an Apple Silicon MacBook Air (M4, 16 GB RAM), using P
 
 See `docs/evaluation_protocol.md` for the full methodology and limitations.
 
+## Model Architecture and Workflow
+
+The project explores two complementary approaches to manufacturing defect detection:
+
+### 1. Supervised Image Classification
+
+MobileNetV2 is used to classify product images into normal and defective categories. The model learns visual patterns from labelled training images and predicts whether an input product is defective.
+
+Grad-CAM is used to visualise the image regions that influence the model's predictions, helping inspect whether its attention is focused on relevant defect areas.
+
+### 2. Unsupervised Anomaly Detection
+
+PatchCore is used to identify abnormal patterns without requiring defective examples during training. It learns representations of normal product images and compares test-image features against the learned normal feature memory.
+
+Images with sufficiently high anomaly scores are identified as potential defects.
+
+### 3. Evaluation Across Product Categories
+
+Both approaches are explored across Hazelnut, Metal Nut and Screw categories from MVTec AD.
+
+The experiments investigate classification performance, anomaly detection, visual explanations and the ability to identify defect types that were not explicitly represented during supervised training.
+
 ## Project Structure
 
 | Folder | Purpose |
