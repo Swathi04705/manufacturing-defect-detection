@@ -1,0 +1,198 @@
+{
+  "analysis": "Grad-CAM against ground-truth masks. Additional to protocol B, not a segmentation result.",
+  "split_fingerprint": "687eb6f36342ad13",
+  "device": "mps",
+  "heat_threshold": 0.5,
+  "models_sha256": {
+    "1": "ed010796dbca6d6dc1ad446b9733b8978b6c1f4cc576e640adcadffa8951586c",
+    "2": "0194983d86c07fcd3e509bf2ebafcce0b4c3adee5a3bd63b5223b26b81db6b58",
+    "3": "447659f0a1f13b92ab8601b16bd3dac9c723cc989866e8dc52820e8b3f334da8",
+    "4": "3171c8d888b5b9b3ebf7c4b7131f1cb09fc43bd60d2c2d1205dc4e6e3cd31d1e",
+    "5": "d4f1fa72bfa452d4b2ae36d00fa53eaece7e6a92ee49a80f8f6ea3693b639119"
+  },
+  "responds_near_defect_supported": true,
+  "all": {
+    "images": 70,
+    "cell_hits": 63,
+    "cell_hit_95_interval": [
+      0.8076687752123195,
+      0.9507113248938538
+    ],
+    "cell_hit": 0.9,
+    "centre_hit": 0.38571428571428573,
+    "heat_share": 0.14417327352400336,
+    "iou": 0.14999608922812876,
+    "other_cell_hit": 0.4395604395604396,
+    "other_centre_hit": 0.15164835164835166,
+    "other_heat_share": 0.1032846424883381,
+    "other_iou": 0.09139938607839038,
+    "defect_area": 0.033546366010393416,
+    "best_possible_iou": 0.4054892647084418
+  },
+  "rounds": {
+    "1": {
+      "images": 14,
+      "cell_hits": 14,
+      "cell_hit_95_interval": [
+        0.7846829880728186,
+        1.0
+      ],
+      "cell_hit": 1.0,
+      "centre_hit": 0.5,
+      "heat_share": 0.12424820555107934,
+      "iou": 0.1408006729875284,
+      "other_cell_hit": 0.47252747252747257,
+      "other_centre_hit": 0.17032967032967036,
+      "other_heat_share": 0.08591250250925782,
+      "other_iou": 0.089184404852138,
+      "defect_area": 0.02655867167881557,
+      "best_possible_iou": 0.45031845070212034
+    },
+    "2": {
+      "images": 14,
+      "cell_hits": 12,
+      "cell_hit_95_interval": [
+        0.600580922361363,
+        0.9599069262620787
+      ],
+      "cell_hit": 0.8571428571428571,
+      "centre_hit": 0.42857142857142855,
+      "heat_share": 0.16078543476760387,
+      "iou": 0.1586211864721146,
+      "other_cell_hit": 0.40109890109890106,
+      "other_centre_hit": 0.1483516483516484,
+      "other_heat_share": 0.10942471246628453,
+      "other_iou": 0.09226549976610932,
+      "defect_area": 0.03732361112322126,
+      "best_possible_iou": 0.37253684517090363
+    },
+    "3": {
+      "images": 14,
+      "cell_hits": 14,
+      "cell_hit_95_interval": [
+        0.7846829880728186,
+        1.0
+      ],
+      "cell_hit": 1.0,
+      "centre_hit": 0.35714285714285715,
+      "heat_share": 0.1754020263573953,
+      "iou": 0.1758575067621364,
+      "other_cell_hit": 0.5494505494505495,
+      "other_centre_hit": 0.21978021978021975,
+      "other_heat_share": 0.1348809181111062,
+      "other_iou": 0.10068083675467158,
+      "defect_area": 0.048214503696986606,
+      "best_possible_iou": 0.42832573033244054
+    },
+    "4": {
+      "images": 14,
+      "cell_hits": 10,
+      "cell_hit_95_interval": [
+        0.4535045882751561,
+        0.882788120898909
+      ],
+      "cell_hit": 0.7142857142857143,
+      "centre_hit": 0.21428571428571427,
+      "heat_share": 0.07580738009086677,
+      "iou": 0.08636922238272533,
+      "other_cell_hit": 0.26373626373626374,
+      "other_centre_hit": 0.027472527472527476,
+      "other_heat_share": 0.04582406406722419,
+      "other_iou": 0.04990529008116381,
+      "defect_area": 0.01435920170375279,
+      "best_possible_iou": 0.33857957579623676
+    },
+    "5": {
+      "images": 14,
+      "cell_hits": 13,
+      "cell_hit_95_interval": [
+        0.6853073044604219,
+        0.9872781138877085
+      ],
+      "cell_hit": 0.9285714285714286,
+      "centre_hit": 0.42857142857142855,
+      "heat_share": 0.18462332085307157,
+      "iou": 0.18833185753613907,
+      "other_cell_hit": 0.510989010989011,
+      "other_centre_hit": 0.19230769230769232,
+      "other_heat_share": 0.14038101528781774,
+      "other_iou": 0.12496089893786931,
+      "defect_area": 0.04127584184919085,
+      "best_possible_iou": 0.4376857215405074
+    }
+  },
+  "types": {
+    "crack": {
+      "images": 18,
+      "cell_hits": 18,
+      "cell_hit_95_interval": [
+        0.8241154494176252,
+        1.0
+      ],
+      "cell_hit": 1.0,
+      "centre_hit": 0.6666666666666666,
+      "heat_share": 0.30793289509084487,
+      "iou": 0.2816221957104795,
+      "other_cell_hit": 0.45299145299145305,
+      "other_centre_hit": 0.15384615384615388,
+      "other_heat_share": 0.08665436718185184,
+      "other_iou": 0.07839418806049209,
+      "defect_area": 0.08400917053222656,
+      "best_possible_iou": 0.5694474144363725
+    },
+    "cut": {
+      "images": 17,
+      "cell_hits": 15,
+      "cell_hit_95_interval": [
+        0.6566315750229009,
+        0.9671209199870792
+      ],
+      "cell_hit": 0.8823529411764706,
+      "centre_hit": 0.17647058823529413,
+      "heat_share": 0.04685132347923868,
+      "iou": 0.05529808920672772,
+      "other_cell_hit": 0.39819004524886875,
+      "other_centre_hit": 0.15384615384615388,
+      "other_heat_share": 0.11564489950376408,
+      "other_iou": 0.099939650742504,
+      "defect_area": 0.008768418255974264,
+      "best_possible_iou": 0.20375663575821812
+    },
+    "hole": {
+      "images": 18,
+      "cell_hits": 14,
+      "cell_hit_95_interval": [
+        0.547849735476945,
+        0.9099921808661801
+      ],
+      "cell_hit": 0.7777777777777778,
+      "centre_hit": 0.16666666666666666,
+      "heat_share": 0.07747906260192394,
+      "iou": 0.09125604762744813,
+      "other_cell_hit": 0.46153846153846145,
+      "other_centre_hit": 0.15384615384615385,
+      "other_heat_share": 0.1140422053685119,
+      "other_iou": 0.10035071514067347,
+      "defect_area": 0.013335545857747396,
+      "best_possible_iou": 0.3683086444272833
+    },
+    "print": {
+      "images": 17,
+      "cell_hits": 16,
+      "cell_hit_95_interval": [
+        0.730174547964372,
+        0.9895398693548358
+      ],
+      "cell_hit": 0.9411764705882353,
+      "centre_hit": 0.5294117647058824,
+      "heat_share": 0.1387200828860788,
+      "iou": 0.16752060878658506,
+      "other_cell_hit": 0.4434389140271493,
+      "other_centre_hit": 0.14479638009049775,
+      "other_heat_share": 0.09714255157136059,
+      "other_iou": 0.08715145324963415,
+      "defect_area": 0.026292800903320312,
+      "best_possible_iou": 0.47298686247972993
+    }
+  }
+}

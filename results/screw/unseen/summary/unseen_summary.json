@@ -1,0 +1,179 @@
+{
+  "protocol": "B: supervised cross-validation on screw. Not the official MVTec AD protocol.",
+  "split_fingerprint": "dad9863e1b535c5b",
+  "patchcore_false_alarms": 1,
+  "hidden_types": {
+    "manipulated_front": {
+      "unseen": 24,
+      "unseen_found": 5,
+      "unseen_95_interval": [
+        0.09244689104788088,
+        0.40470844485235474
+      ],
+      "unseen_found_by_finished_models": 7,
+      "seen": 95,
+      "seen_found": 69,
+      "good": 41,
+      "false_alarms": 1,
+      "false_alarm_95_interval": [
+        0.004318420270716478,
+        0.12595347011678087
+      ],
+      "unseen_found_at_0.5": 7,
+      "false_alarms_at_0.5": 4,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.6769444444444445,
+        "rounds": [
+          0.8222222222222222,
+          0.65,
+          0.625,
+          0.6,
+          0.6875
+        ]
+      },
+      "conclusion": "not shown",
+      "patchcore_found": 2,
+      "mcnemar_p": 0.453125,
+      "mcnemar_p_holm": 0.453125,
+      "patchcore_helps": false
+    },
+    "scratch_head": {
+      "unseen": 24,
+      "unseen_found": 10,
+      "unseen_95_interval": [
+        0.24467347246538232,
+        0.6116566235061137
+      ],
+      "unseen_found_by_finished_models": 20,
+      "seen": 95,
+      "seen_found": 62,
+      "good": 41,
+      "false_alarms": 1,
+      "false_alarm_95_interval": [
+        0.004318420270716478,
+        0.12595347011678087
+      ],
+      "unseen_found_at_0.5": 15,
+      "false_alarms_at_0.5": 7,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.8095833333333335,
+        "rounds": [
+          0.8666666666666667,
+          0.675,
+          1.0,
+          0.85,
+          0.65625
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 6,
+      "mcnemar_p": 0.21875,
+      "mcnemar_p_holm": 0.4375,
+      "patchcore_helps": false
+    },
+    "scratch_neck": {
+      "unseen": 25,
+      "unseen_found": 14,
+      "unseen_95_interval": [
+        0.37067017019564436,
+        0.7333462505299743
+      ],
+      "unseen_found_by_finished_models": 22,
+      "seen": 94,
+      "seen_found": 49,
+      "good": 41,
+      "false_alarms": 5,
+      "false_alarm_95_interval": [
+        0.05323257997340823,
+        0.2554450764884486
+      ],
+      "unseen_found_at_0.5": 21,
+      "false_alarms_at_0.5": 7,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.9011111111111111,
+        "rounds": [
+          0.7555555555555555,
+          0.975,
+          1.0,
+          0.975,
+          0.8
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 22,
+      "mcnemar_p": 0.0078125,
+      "mcnemar_p_holm": 0.0390625,
+      "patchcore_helps": true
+    },
+    "thread_side": {
+      "unseen": 23,
+      "unseen_found": 10,
+      "unseen_95_interval": [
+        0.25634368332198654,
+        0.6318895069498304
+      ],
+      "unseen_found_by_finished_models": 11,
+      "seen": 96,
+      "seen_found": 66,
+      "good": 41,
+      "false_alarms": 3,
+      "false_alarm_95_interval": [
+        0.02519737325256414,
+        0.19427740017211295
+      ],
+      "unseen_found_at_0.5": 12,
+      "false_alarms_at_0.5": 5,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.8397222222222223,
+        "rounds": [
+          0.8611111111111112,
+          0.85,
+          0.6875,
+          0.95,
+          0.85
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 3,
+      "mcnemar_p": 0.0390625,
+      "mcnemar_p_holm": 0.15625,
+      "patchcore_helps": false
+    },
+    "thread_top": {
+      "unseen": 23,
+      "unseen_found": 8,
+      "unseen_95_interval": [
+        0.18811054636982238,
+        0.5511002309310836
+      ],
+      "unseen_found_by_finished_models": 16,
+      "seen": 96,
+      "seen_found": 56,
+      "good": 41,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        0.0,
+        0.08567044886890744
+      ],
+      "unseen_found_at_0.5": 16,
+      "false_alarms_at_0.5": 4,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.8440277777777778,
+        "rounds": [
+          0.8888888888888888,
+          0.6875,
+          0.8,
+          0.84375,
+          1.0
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 14,
+      "mcnemar_p": 0.109375,
+      "mcnemar_p_holm": 0.328125,
+      "patchcore_helps": false
+    }
+  },
+  "note": "This experiment was added after the PatchCore result on screw was known. Its rules were set before training.",
+  "classifier_finds_more": []
+}

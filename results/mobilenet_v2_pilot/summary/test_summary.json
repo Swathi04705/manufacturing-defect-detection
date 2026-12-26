@@ -1,0 +1,59 @@
+{
+  "protocol": "B: supervised cross-validation. Not the official MVTec AD protocol.",
+  "split_fingerprint": "687eb6f36342ad13",
+  "runs": {
+    "1": "round1_20261225_191844",
+    "2": "round2_20261225_193935",
+    "3": "round3_20261225_194107",
+    "4": "round4_20261225_194258",
+    "5": "round5_20261225_194459"
+  },
+  "pooled": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion": {
+      "true_good": 40,
+      "false_alarm": 0,
+      "missed_defect": 0,
+      "found_defect": 70
+    }
+  },
+  "recall_95_interval": [
+    0.9479751251327164,
+    0.9999999999999998
+  ],
+  "false_alarm_rate_95_interval": [
+    0.0,
+    0.08762453925039232
+  ],
+  "rounds": {
+    "accuracy": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "precision": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "recall": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "f1": {
+      "mean": 1.0,
+      "sd": 0.0
+    },
+    "roc_auc": {
+      "mean": 1.0,
+      "sd": 0.0
+    }
+  },
+  "defects_found_by_type": {
+    "crack": "18 of 18",
+    "cut": "17 of 17",
+    "hole": "18 of 18",
+    "print": "17 of 17"
+  }
+}

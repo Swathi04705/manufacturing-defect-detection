@@ -1,0 +1,31 @@
+{
+  "protocol": "A: official MVTec AD protocol",
+  "method": "PatchCore, WideResNet-50",
+  "settings": {
+    "image_size": 224,
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "patch_size": 3,
+    "dimensions": 1024,
+    "memory_share": 0.01,
+    "projection": 128,
+    "starting_points": 10,
+    "smoothing": 4,
+    "threshold_percentile": 95,
+    "seed": 42
+  },
+  "training_images": 391,
+  "patches_in_memory": 3065,
+  "threshold": 4.3131608963012695,
+  "minutes": 10.9,
+  "device": "mps",
+  "memory_use": {
+    "gpu_memory_peak_gb": 2.29,
+    "process_memory_peak_gb": 2.5,
+    "available_before_gb": 4.21,
+    "available_lowest_gb": 2.22,
+    "swap_change_gb": 0.71
+  }
+}

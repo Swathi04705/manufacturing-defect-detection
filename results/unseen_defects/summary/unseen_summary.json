@@ -1,0 +1,126 @@
+{
+  "protocol": "B: supervised, one defect type hidden. Not the official MVTec AD protocol.",
+  "split_fingerprint": "687eb6f36342ad13",
+  "hidden_types": {
+    "crack": {
+      "unseen": 18,
+      "unseen_found": 14,
+      "unseen_95_interval": [
+        0.547849735476945,
+        0.9099921808661801
+      ],
+      "unseen_found_by_finished_models": 18,
+      "seen": 52,
+      "seen_found": 52,
+      "good": 40,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        0.0,
+        0.08762453925039232
+      ],
+      "unseen_found_at_0.5": 14,
+      "false_alarms_at_0.5": 0,
+      "roc_auc_unseen_against_good": {
+        "mean": 1.0,
+        "rounds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "conclusion": "generalises partly"
+    },
+    "cut": {
+      "unseen": 17,
+      "unseen_found": 17,
+      "unseen_95_interval": [
+        0.8156763396284354,
+        1.0
+      ],
+      "unseen_found_by_finished_models": 17,
+      "seen": 53,
+      "seen_found": 53,
+      "good": 40,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        0.0,
+        0.08762453925039232
+      ],
+      "unseen_found_at_0.5": 17,
+      "false_alarms_at_0.5": 0,
+      "roc_auc_unseen_against_good": {
+        "mean": 1.0,
+        "rounds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "conclusion": "generalises well"
+    },
+    "hole": {
+      "unseen": 18,
+      "unseen_found": 17,
+      "unseen_95_interval": [
+        0.7424220019799247,
+        0.9901250641690756
+      ],
+      "unseen_found_by_finished_models": 18,
+      "seen": 52,
+      "seen_found": 52,
+      "good": 40,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        0.0,
+        0.08762453925039232
+      ],
+      "unseen_found_at_0.5": 17,
+      "false_alarms_at_0.5": 0,
+      "roc_auc_unseen_against_good": {
+        "mean": 1.0,
+        "rounds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "conclusion": "generalises well"
+    },
+    "print": {
+      "unseen": 17,
+      "unseen_found": 5,
+      "unseen_95_interval": [
+        0.13279793865556405,
+        0.5313353332621391
+      ],
+      "unseen_found_by_finished_models": 17,
+      "seen": 53,
+      "seen_found": 50,
+      "good": 40,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        0.0,
+        0.08762453925039232
+      ],
+      "unseen_found_at_0.5": 6,
+      "false_alarms_at_0.5": 1,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.8322916666666667,
+        "rounds": [
+          0.953125,
+          0.875,
+          1.0,
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      },
+      "conclusion": "generalises partly"
+    }
+  }
+}

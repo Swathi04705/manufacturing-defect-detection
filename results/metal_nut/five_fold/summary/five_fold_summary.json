@@ -1,0 +1,65 @@
+{
+  "protocol": "B: supervised cross-validation on metal nut. Not the official MVTec AD protocol.",
+  "split_fingerprint": "086d3cd46448f869",
+  "pooled": {
+    "accuracy": 0.9130434782608695,
+    "precision": 0.9882352941176471,
+    "recall": 0.9032258064516129,
+    "f1": 0.9438202247191011,
+    "confusion": {
+      "true_good": 21,
+      "false_alarm": 1,
+      "missed_defect": 9,
+      "found_defect": 84
+    }
+  },
+  "recall_95_interval": [
+    0.8262116454045955,
+    0.9482489169983388
+  ],
+  "false_alarm_rate_95_interval": [
+    0.008069219301147859,
+    0.21798489499518056
+  ],
+  "conclusion": "works partly",
+  "rounds": {
+    "accuracy": {
+      "mean": 0.9120303030303031,
+      "sd": 0.033788829990687434
+    },
+    "precision": {
+      "mean": 0.9888888888888889,
+      "sd": 0.024845199749997673
+    },
+    "recall": {
+      "mean": 0.9028070175438596,
+      "sd": 0.04676425037382966
+    },
+    "f1": {
+      "mean": 0.9430106436298388,
+      "sd": 0.02276345629757823
+    },
+    "roc_auc": {
+      "mean": 0.9833333333333334,
+      "sd": 0.015214515486254621
+    }
+  },
+  "defects_found_by_type": {
+    "bent": [
+      23,
+      25
+    ],
+    "color": [
+      16,
+      22
+    ],
+    "flip": [
+      23,
+      23
+    ],
+    "scratch": [
+      22,
+      23
+    ]
+  }
+}

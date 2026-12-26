@@ -1,0 +1,15 @@
+# Settings for the local demo. Streamlit reads this file when it starts from the project folder.
+[server]
+address = "localhost"       # only this Mac can open the demo
+headless = true             # do not ask for an email address on the first start
+maxUploadSize = 20          # MB
+
+[browser]
+gatherUsageStats = false    # send no usage statistics
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#257de0"

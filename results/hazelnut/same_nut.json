@@ -1,0 +1,2004 @@
+{
+ "settings": {
+  "size": 512,
+  "keypoints": 800,
+  "same_nut": 12,
+  "opencv": "4.12.0"
+ },
+ "groups": [
+  [
+   "train/good/003.png",
+   "train/good/390.png"
+  ],
+  [
+   "train/good/004.png",
+   "train/good/006.png"
+  ],
+  [
+   "train/good/007.png",
+   "train/good/009.png"
+  ],
+  [
+   "train/good/010.png",
+   "train/good/013.png"
+  ],
+  [
+   "train/good/012.png",
+   "train/good/023.png"
+  ],
+  [
+   "train/good/014.png",
+   "train/good/016.png"
+  ],
+  [
+   "train/good/017.png",
+   "train/good/019.png"
+  ],
+  [
+   "train/good/022.png",
+   "train/good/024.png"
+  ],
+  [
+   "train/good/028.png",
+   "train/good/030.png"
+  ],
+  [
+   "train/good/031.png",
+   "train/good/033.png"
+  ],
+  [
+   "train/good/036.png",
+   "train/good/037.png"
+  ],
+  [
+   "train/good/045.png",
+   "train/good/046.png"
+  ],
+  [
+   "train/good/047.png",
+   "train/good/048.png",
+   "train/good/049.png"
+  ],
+  [
+   "train/good/051.png",
+   "train/good/052.png",
+   "train/good/053.png",
+   "train/good/054.png",
+   "train/good/057.png"
+  ],
+  [
+   "train/good/055.png",
+   "train/good/077.png"
+  ],
+  [
+   "train/good/059.png",
+   "train/good/060.png",
+   "train/good/061.png",
+   "train/good/062.png",
+   "train/good/063.png"
+  ],
+  [
+   "train/good/065.png",
+   "train/good/067.png",
+   "train/good/068.png",
+   "train/good/069.png",
+   "train/good/070.png",
+   "train/good/071.png",
+   "train/good/072.png"
+  ],
+  [
+   "train/good/066.png",
+   "train/good/088.png"
+  ],
+  [
+   "train/good/073.png",
+   "train/good/074.png",
+   "train/good/075.png"
+  ],
+  [
+   "train/good/076.png",
+   "train/good/078.png",
+   "train/good/079.png",
+   "train/good/080.png"
+  ],
+  [
+   "train/good/081.png",
+   "train/good/083.png",
+   "train/good/084.png"
+  ],
+  [
+   "train/good/085.png",
+   "train/good/086.png"
+  ],
+  [
+   "train/good/087.png",
+   "train/good/089.png"
+  ],
+  [
+   "train/good/090.png",
+   "train/good/091.png"
+  ],
+  [
+   "train/good/092.png",
+   "train/good/094.png"
+  ],
+  [
+   "train/good/095.png",
+   "train/good/096.png"
+  ],
+  [
+   "train/good/097.png",
+   "train/good/098.png"
+  ],
+  [
+   "train/good/099.png",
+   "train/good/120.png"
+  ],
+  [
+   "train/good/100.png",
+   "train/good/101.png",
+   "train/good/102.png",
+   "train/good/103.png",
+   "train/good/104.png"
+  ],
+  [
+   "train/good/105.png",
+   "train/good/106.png"
+  ],
+  [
+   "train/good/107.png",
+   "train/good/108.png"
+  ],
+  [
+   "train/good/109.png",
+   "train/good/111.png",
+   "train/good/112.png"
+  ],
+  [
+   "train/good/113.png",
+   "train/good/114.png",
+   "train/good/115.png"
+  ],
+  [
+   "train/good/116.png",
+   "train/good/117.png"
+  ],
+  [
+   "train/good/118.png",
+   "train/good/119.png"
+  ],
+  [
+   "train/good/121.png",
+   "train/good/122.png"
+  ],
+  [
+   "train/good/123.png",
+   "train/good/124.png",
+   "train/good/125.png",
+   "train/good/126.png",
+   "train/good/127.png",
+   "train/good/128.png"
+  ],
+  [
+   "train/good/129.png",
+   "train/good/131.png",
+   "train/good/132.png"
+  ],
+  [
+   "train/good/130.png",
+   "train/good/142.png"
+  ],
+  [
+   "train/good/136.png",
+   "train/good/137.png",
+   "train/good/138.png"
+  ],
+  [
+   "train/good/141.png",
+   "train/good/241.png"
+  ],
+  [
+   "train/good/144.png",
+   "train/good/145.png"
+  ],
+  [
+   "train/good/146.png",
+   "train/good/147.png",
+   "train/good/148.png"
+  ],
+  [
+   "train/good/149.png",
+   "train/good/150.png",
+   "train/good/151.png"
+  ],
+  [
+   "train/good/152.png",
+   "train/good/154.png",
+   "train/good/155.png",
+   "train/good/161.png",
+   "train/good/162.png",
+   "train/good/163.png"
+  ],
+  [
+   "train/good/156.png",
+   "train/good/157.png",
+   "train/good/158.png",
+   "train/good/159.png",
+   "train/good/160.png"
+  ],
+  [
+   "train/good/164.png",
+   "train/good/175.png"
+  ],
+  [
+   "train/good/165.png",
+   "train/good/166.png",
+   "train/good/167.png"
+  ],
+  [
+   "train/good/168.png",
+   "train/good/169.png",
+   "train/good/170.png"
+  ],
+  [
+   "train/good/172.png",
+   "train/good/173.png",
+   "train/good/174.png"
+  ],
+  [
+   "train/good/176.png",
+   "train/good/177.png",
+   "train/good/178.png"
+  ],
+  [
+   "train/good/179.png",
+   "train/good/181.png"
+  ],
+  [
+   "train/good/180.png",
+   "train/good/200.png"
+  ],
+  [
+   "train/good/182.png",
+   "train/good/183.png"
+  ],
+  [
+   "train/good/184.png",
+   "train/good/185.png",
+   "train/good/186.png"
+  ],
+  [
+   "train/good/187.png",
+   "train/good/188.png",
+   "train/good/190.png"
+  ],
+  [
+   "train/good/192.png",
+   "train/good/193.png",
+   "train/good/194.png"
+  ],
+  [
+   "train/good/195.png",
+   "train/good/196.png",
+   "train/good/197.png"
+  ],
+  [
+   "train/good/198.png",
+   "train/good/199.png",
+   "train/good/201.png"
+  ],
+  [
+   "train/good/202.png",
+   "train/good/203.png"
+  ],
+  [
+   "train/good/204.png",
+   "train/good/205.png",
+   "train/good/206.png"
+  ],
+  [
+   "train/good/207.png",
+   "train/good/208.png",
+   "train/good/209.png"
+  ],
+  [
+   "train/good/211.png",
+   "train/good/242.png",
+   "train/good/252.png"
+  ],
+  [
+   "train/good/212.png",
+   "train/good/213.png"
+  ],
+  [
+   "train/good/214.png",
+   "train/good/215.png"
+  ],
+  [
+   "train/good/216.png",
+   "train/good/217.png"
+  ],
+  [
+   "train/good/220.png",
+   "train/good/222.png"
+  ],
+  [
+   "train/good/221.png",
+   "train/good/232.png"
+  ],
+  [
+   "train/good/223.png",
+   "train/good/224.png"
+  ],
+  [
+   "train/good/225.png",
+   "train/good/227.png"
+  ],
+  [
+   "train/good/228.png",
+   "train/good/229.png"
+  ],
+  [
+   "train/good/230.png",
+   "train/good/231.png"
+  ],
+  [
+   "train/good/233.png",
+   "train/good/234.png"
+  ],
+  [
+   "train/good/235.png",
+   "train/good/236.png",
+   "train/good/237.png"
+  ],
+  [
+   "train/good/238.png",
+   "train/good/239.png",
+   "train/good/240.png"
+  ],
+  [
+   "train/good/243.png",
+   "train/good/244.png"
+  ],
+  [
+   "train/good/245.png",
+   "train/good/246.png",
+   "train/good/247.png"
+  ],
+  [
+   "train/good/248.png",
+   "train/good/249.png",
+   "train/good/250.png"
+  ],
+  [
+   "train/good/253.png",
+   "train/good/254.png",
+   "train/good/255.png",
+   "train/good/257.png"
+  ],
+  [
+   "train/good/258.png",
+   "train/good/260.png",
+   "train/good/261.png"
+  ],
+  [
+   "train/good/259.png",
+   "train/good/262.png"
+  ],
+  [
+   "train/good/263.png",
+   "train/good/274.png",
+   "train/good/285.png"
+  ],
+  [
+   "train/good/264.png",
+   "train/good/265.png",
+   "train/good/268.png"
+  ],
+  [
+   "train/good/266.png",
+   "train/good/267.png"
+  ],
+  [
+   "train/good/269.png",
+   "train/good/271.png"
+  ],
+  [
+   "train/good/296.png",
+   "train/good/316.png"
+  ],
+  [
+   "train/good/307.png",
+   "train/good/317.png"
+  ],
+  [
+   "train/good/323.png",
+   "train/good/342.png"
+  ],
+  [
+   "train/good/334.png",
+   "train/good/350.png",
+   "train/good/361.png",
+   "train/good/372.png"
+  ],
+  [
+   "train/good/335.png",
+   "train/good/343.png"
+  ],
+  [
+   "train/good/344.png",
+   "train/good/346.png"
+  ],
+  [
+   "train/good/347.png",
+   "train/good/349.png"
+  ],
+  [
+   "train/good/348.png",
+   "train/good/351.png"
+  ],
+  [
+   "train/good/352.png",
+   "train/good/353.png"
+  ],
+  [
+   "train/good/356.png",
+   "train/good/357.png",
+   "train/good/358.png"
+  ],
+  [
+   "train/good/362.png",
+   "train/good/364.png"
+  ],
+  [
+   "train/good/365.png",
+   "train/good/367.png"
+  ],
+  [
+   "train/good/368.png",
+   "train/good/370.png"
+  ],
+  [
+   "train/good/371.png",
+   "train/good/374.png"
+  ],
+  [
+   "train/good/375.png",
+   "train/good/377.png"
+  ],
+  [
+   "train/good/378.png",
+   "train/good/380.png"
+  ],
+  [
+   "train/good/381.png",
+   "train/good/384.png"
+  ],
+  [
+   "train/good/387.png",
+   "train/good/389.png"
+  ]
+ ],
+ "pairs": [
+  [
+   476,
+   "train/good/371.png",
+   "train/good/374.png"
+  ],
+  [
+   398,
+   "train/good/129.png",
+   "train/good/132.png"
+  ],
+  [
+   358,
+   "train/good/204.png",
+   "train/good/206.png"
+  ],
+  [
+   339,
+   "train/good/051.png",
+   "train/good/054.png"
+  ],
+  [
+   336,
+   "train/good/255.png",
+   "train/good/257.png"
+  ],
+  [
+   319,
+   "train/good/054.png",
+   "train/good/057.png"
+  ],
+  [
+   312,
+   "train/good/204.png",
+   "train/good/205.png"
+  ],
+  [
+   311,
+   "train/good/348.png",
+   "train/good/351.png"
+  ],
+  [
+   300,
+   "train/good/184.png",
+   "train/good/185.png"
+  ],
+  [
+   299,
+   "train/good/225.png",
+   "train/good/227.png"
+  ],
+  [
+   296,
+   "train/good/157.png",
+   "train/good/159.png"
+  ],
+  [
+   292,
+   "train/good/205.png",
+   "train/good/206.png"
+  ],
+  [
+   289,
+   "train/good/061.png",
+   "train/good/063.png"
+  ],
+  [
+   286,
+   "train/good/085.png",
+   "train/good/086.png"
+  ],
+  [
+   286,
+   "train/good/095.png",
+   "train/good/096.png"
+  ],
+  [
+   286,
+   "train/good/126.png",
+   "train/good/127.png"
+  ],
+  [
+   285,
+   "train/good/211.png",
+   "train/good/252.png"
+  ],
+  [
+   283,
+   "train/good/051.png",
+   "train/good/057.png"
+  ],
+  [
+   281,
+   "train/good/073.png",
+   "train/good/074.png"
+  ],
+  [
+   279,
+   "train/good/161.png",
+   "train/good/163.png"
+  ],
+  [
+   277,
+   "train/good/161.png",
+   "train/good/162.png"
+  ],
+  [
+   273,
+   "train/good/188.png",
+   "train/good/190.png"
+  ],
+  [
+   273,
+   "train/good/258.png",
+   "train/good/261.png"
+  ],
+  [
+   272,
+   "train/good/207.png",
+   "train/good/209.png"
+  ],
+  [
+   271,
+   "train/good/176.png",
+   "train/good/178.png"
+  ],
+  [
+   266,
+   "train/good/221.png",
+   "train/good/232.png"
+  ],
+  [
+   265,
+   "train/good/076.png",
+   "train/good/080.png"
+  ],
+  [
+   264,
+   "train/good/031.png",
+   "train/good/033.png"
+  ],
+  [
+   263,
+   "train/good/017.png",
+   "train/good/019.png"
+  ],
+  [
+   259,
+   "train/good/259.png",
+   "train/good/262.png"
+  ],
+  [
+   258,
+   "train/good/081.png",
+   "train/good/083.png"
+  ],
+  [
+   255,
+   "train/good/260.png",
+   "train/good/261.png"
+  ],
+  [
+   251,
+   "train/good/114.png",
+   "train/good/115.png"
+  ],
+  [
+   251,
+   "train/good/116.png",
+   "train/good/117.png"
+  ],
+  [
+   250,
+   "train/good/152.png",
+   "train/good/155.png"
+  ],
+  [
+   246,
+   "train/good/158.png",
+   "train/good/159.png"
+  ],
+  [
+   245,
+   "train/good/152.png",
+   "train/good/154.png"
+  ],
+  [
+   244,
+   "train/good/149.png",
+   "train/good/150.png"
+  ],
+  [
+   243,
+   "train/good/126.png",
+   "train/good/128.png"
+  ],
+  [
+   243,
+   "train/good/162.png",
+   "train/good/163.png"
+  ],
+  [
+   243,
+   "train/good/214.png",
+   "train/good/215.png"
+  ],
+  [
+   241,
+   "train/good/052.png",
+   "train/good/053.png"
+  ],
+  [
+   239,
+   "train/good/129.png",
+   "train/good/131.png"
+  ],
+  [
+   239,
+   "train/good/184.png",
+   "train/good/186.png"
+  ],
+  [
+   239,
+   "train/good/368.png",
+   "train/good/370.png"
+  ],
+  [
+   236,
+   "train/good/245.png",
+   "train/good/246.png"
+  ],
+  [
+   234,
+   "train/good/130.png",
+   "train/good/142.png"
+  ],
+  [
+   231,
+   "train/good/097.png",
+   "train/good/098.png"
+  ],
+  [
+   229,
+   "train/good/265.png",
+   "train/good/268.png"
+  ],
+  [
+   228,
+   "train/good/127.png",
+   "train/good/128.png"
+  ],
+  [
+   227,
+   "train/good/053.png",
+   "train/good/054.png"
+  ],
+  [
+   227,
+   "train/good/131.png",
+   "train/good/132.png"
+  ],
+  [
+   227,
+   "train/good/220.png",
+   "train/good/222.png"
+  ],
+  [
+   223,
+   "train/good/065.png",
+   "train/good/071.png"
+  ],
+  [
+   220,
+   "train/good/185.png",
+   "train/good/186.png"
+  ],
+  [
+   218,
+   "train/good/113.png",
+   "train/good/114.png"
+  ],
+  [
+   213,
+   "train/good/361.png",
+   "train/good/372.png"
+  ],
+  [
+   212,
+   "train/good/118.png",
+   "train/good/119.png"
+  ],
+  [
+   210,
+   "train/good/335.png",
+   "train/good/343.png"
+  ],
+  [
+   205,
+   "train/good/100.png",
+   "train/good/102.png"
+  ],
+  [
+   203,
+   "train/good/052.png",
+   "train/good/054.png"
+  ],
+  [
+   203,
+   "train/good/079.png",
+   "train/good/080.png"
+  ],
+  [
+   202,
+   "train/good/157.png",
+   "train/good/158.png"
+  ],
+  [
+   202,
+   "train/good/179.png",
+   "train/good/181.png"
+  ],
+  [
+   201,
+   "train/good/047.png",
+   "train/good/048.png"
+  ],
+  [
+   200,
+   "train/good/003.png",
+   "train/good/390.png"
+  ],
+  [
+   195,
+   "train/good/051.png",
+   "train/good/053.png"
+  ],
+  [
+   194,
+   "train/good/062.png",
+   "train/good/063.png"
+  ],
+  [
+   194,
+   "train/good/103.png",
+   "train/good/104.png"
+  ],
+  [
+   194,
+   "train/good/223.png",
+   "train/good/224.png"
+  ],
+  [
+   193,
+   "train/good/235.png",
+   "train/good/237.png"
+  ],
+  [
+   192,
+   "train/good/387.png",
+   "train/good/389.png"
+  ],
+  [
+   191,
+   "train/good/051.png",
+   "train/good/052.png"
+  ],
+  [
+   191,
+   "train/good/076.png",
+   "train/good/078.png"
+  ],
+  [
+   190,
+   "train/good/207.png",
+   "train/good/208.png"
+  ],
+  [
+   187,
+   "train/good/198.png",
+   "train/good/199.png"
+  ],
+  [
+   186,
+   "train/good/061.png",
+   "train/good/062.png"
+  ],
+  [
+   186,
+   "train/good/113.png",
+   "train/good/115.png"
+  ],
+  [
+   182,
+   "train/good/198.png",
+   "train/good/201.png"
+  ],
+  [
+   180,
+   "train/good/146.png",
+   "train/good/147.png"
+  ],
+  [
+   175,
+   "train/good/073.png",
+   "train/good/075.png"
+  ],
+  [
+   174,
+   "train/good/124.png",
+   "train/good/125.png"
+  ],
+  [
+   174,
+   "train/good/362.png",
+   "train/good/364.png"
+  ],
+  [
+   173,
+   "train/good/193.png",
+   "train/good/194.png"
+  ],
+  [
+   173,
+   "train/good/239.png",
+   "train/good/240.png"
+  ],
+  [
+   173,
+   "train/good/248.png",
+   "train/good/250.png"
+  ],
+  [
+   171,
+   "train/good/176.png",
+   "train/good/177.png"
+  ],
+  [
+   170,
+   "train/good/067.png",
+   "train/good/072.png"
+  ],
+  [
+   167,
+   "train/good/177.png",
+   "train/good/178.png"
+  ],
+  [
+   166,
+   "train/good/059.png",
+   "train/good/060.png"
+  ],
+  [
+   165,
+   "train/good/154.png",
+   "train/good/155.png"
+  ],
+  [
+   164,
+   "train/good/045.png",
+   "train/good/046.png"
+  ],
+  [
+   164,
+   "train/good/165.png",
+   "train/good/167.png"
+  ],
+  [
+   164,
+   "train/good/212.png",
+   "train/good/213.png"
+  ],
+  [
+   161,
+   "train/good/047.png",
+   "train/good/049.png"
+  ],
+  [
+   161,
+   "train/good/266.png",
+   "train/good/267.png"
+  ],
+  [
+   160,
+   "train/good/052.png",
+   "train/good/057.png"
+  ],
+  [
+   159,
+   "train/good/208.png",
+   "train/good/209.png"
+  ],
+  [
+   159,
+   "train/good/235.png",
+   "train/good/236.png"
+  ],
+  [
+   158,
+   "train/good/172.png",
+   "train/good/173.png"
+  ],
+  [
+   155,
+   "train/good/099.png",
+   "train/good/120.png"
+  ],
+  [
+   152,
+   "train/good/065.png",
+   "train/good/070.png"
+  ],
+  [
+   152,
+   "train/good/144.png",
+   "train/good/145.png"
+  ],
+  [
+   152,
+   "train/good/258.png",
+   "train/good/260.png"
+  ],
+  [
+   151,
+   "train/good/233.png",
+   "train/good/234.png"
+  ],
+  [
+   150,
+   "train/good/048.png",
+   "train/good/049.png"
+  ],
+  [
+   150,
+   "train/good/078.png",
+   "train/good/079.png"
+  ],
+  [
+   149,
+   "train/good/121.png",
+   "train/good/122.png"
+  ],
+  [
+   147,
+   "train/good/053.png",
+   "train/good/057.png"
+  ],
+  [
+   147,
+   "train/good/070.png",
+   "train/good/071.png"
+  ],
+  [
+   147,
+   "train/good/146.png",
+   "train/good/148.png"
+  ],
+  [
+   147,
+   "train/good/172.png",
+   "train/good/174.png"
+  ],
+  [
+   146,
+   "train/good/101.png",
+   "train/good/102.png"
+  ],
+  [
+   144,
+   "train/good/123.png",
+   "train/good/125.png"
+  ],
+  [
+   142,
+   "train/good/071.png",
+   "train/good/072.png"
+  ],
+  [
+   141,
+   "train/good/092.png",
+   "train/good/094.png"
+  ],
+  [
+   141,
+   "train/good/180.png",
+   "train/good/200.png"
+  ],
+  [
+   137,
+   "train/good/245.png",
+   "train/good/247.png"
+  ],
+  [
+   135,
+   "train/good/004.png",
+   "train/good/006.png"
+  ],
+  [
+   134,
+   "train/good/296.png",
+   "train/good/316.png"
+  ],
+  [
+   133,
+   "train/good/076.png",
+   "train/good/079.png"
+  ],
+  [
+   133,
+   "train/good/152.png",
+   "train/good/162.png"
+  ],
+  [
+   133,
+   "train/good/228.png",
+   "train/good/229.png"
+  ],
+  [
+   132,
+   "train/good/199.png",
+   "train/good/201.png"
+  ],
+  [
+   131,
+   "train/good/065.png",
+   "train/good/072.png"
+  ],
+  [
+   129,
+   "train/good/381.png",
+   "train/good/384.png"
+  ],
+  [
+   128,
+   "train/good/074.png",
+   "train/good/075.png"
+  ],
+  [
+   126,
+   "train/good/307.png",
+   "train/good/317.png"
+  ],
+  [
+   123,
+   "train/good/211.png",
+   "train/good/242.png"
+  ],
+  [
+   122,
+   "train/good/246.png",
+   "train/good/247.png"
+  ],
+  [
+   120,
+   "train/good/036.png",
+   "train/good/037.png"
+  ],
+  [
+   120,
+   "train/good/236.png",
+   "train/good/237.png"
+  ],
+  [
+   119,
+   "train/good/154.png",
+   "train/good/163.png"
+  ],
+  [
+   119,
+   "train/good/242.png",
+   "train/good/252.png"
+  ],
+  [
+   118,
+   "train/good/344.png",
+   "train/good/346.png"
+  ],
+  [
+   116,
+   "train/good/347.png",
+   "train/good/349.png"
+  ],
+  [
+   115,
+   "train/good/147.png",
+   "train/good/148.png"
+  ],
+  [
+   115,
+   "train/good/154.png",
+   "train/good/161.png"
+  ],
+  [
+   114,
+   "train/good/107.png",
+   "train/good/108.png"
+  ],
+  [
+   114,
+   "train/good/169.png",
+   "train/good/170.png"
+  ],
+  [
+   113,
+   "train/good/065.png",
+   "train/good/067.png"
+  ],
+  [
+   110,
+   "train/good/155.png",
+   "train/good/162.png"
+  ],
+  [
+   109,
+   "train/good/028.png",
+   "train/good/030.png"
+  ],
+  [
+   109,
+   "train/good/078.png",
+   "train/good/080.png"
+  ],
+  [
+   106,
+   "train/good/067.png",
+   "train/good/071.png"
+  ],
+  [
+   106,
+   "train/good/123.png",
+   "train/good/124.png"
+  ],
+  [
+   105,
+   "train/good/253.png",
+   "train/good/254.png"
+  ],
+  [
+   104,
+   "train/good/070.png",
+   "train/good/072.png"
+  ],
+  [
+   104,
+   "train/good/083.png",
+   "train/good/084.png"
+  ],
+  [
+   104,
+   "train/good/136.png",
+   "train/good/137.png"
+  ],
+  [
+   104,
+   "train/good/168.png",
+   "train/good/170.png"
+  ],
+  [
+   103,
+   "train/good/182.png",
+   "train/good/183.png"
+  ],
+  [
+   99,
+   "train/good/155.png",
+   "train/good/161.png"
+  ],
+  [
+   98,
+   "train/good/375.png",
+   "train/good/377.png"
+  ],
+  [
+   97,
+   "train/good/100.png",
+   "train/good/101.png"
+  ],
+  [
+   94,
+   "train/good/010.png",
+   "train/good/013.png"
+  ],
+  [
+   93,
+   "train/good/202.png",
+   "train/good/203.png"
+  ],
+  [
+   92,
+   "train/good/378.png",
+   "train/good/380.png"
+  ],
+  [
+   91,
+   "train/good/166.png",
+   "train/good/167.png"
+  ],
+  [
+   90,
+   "train/good/014.png",
+   "train/good/016.png"
+  ],
+  [
+   90,
+   "train/good/067.png",
+   "train/good/070.png"
+  ],
+  [
+   90,
+   "train/good/081.png",
+   "train/good/084.png"
+  ],
+  [
+   89,
+   "train/good/165.png",
+   "train/good/166.png"
+  ],
+  [
+   88,
+   "train/good/248.png",
+   "train/good/249.png"
+  ],
+  [
+   87,
+   "train/good/249.png",
+   "train/good/250.png"
+  ],
+  [
+   84,
+   "train/good/154.png",
+   "train/good/162.png"
+  ],
+  [
+   80,
+   "train/good/155.png",
+   "train/good/163.png"
+  ],
+  [
+   77,
+   "train/good/066.png",
+   "train/good/088.png"
+  ],
+  [
+   76,
+   "train/good/195.png",
+   "train/good/197.png"
+  ],
+  [
+   75,
+   "train/good/195.png",
+   "train/good/196.png"
+  ],
+  [
+   74,
+   "train/good/173.png",
+   "train/good/174.png"
+  ],
+  [
+   72,
+   "train/good/007.png",
+   "train/good/009.png"
+  ],
+  [
+   71,
+   "train/good/152.png",
+   "train/good/163.png"
+  ],
+  [
+   70,
+   "train/good/168.png",
+   "train/good/169.png"
+  ],
+  [
+   69,
+   "train/good/243.png",
+   "train/good/244.png"
+  ],
+  [
+   69,
+   "train/good/269.png",
+   "train/good/271.png"
+  ],
+  [
+   68,
+   "train/good/068.png",
+   "train/good/069.png"
+  ],
+  [
+   68,
+   "train/good/152.png",
+   "train/good/161.png"
+  ],
+  [
+   68,
+   "train/good/238.png",
+   "train/good/240.png"
+  ],
+  [
+   67,
+   "train/good/192.png",
+   "train/good/194.png"
+  ],
+  [
+   62,
+   "train/good/156.png",
+   "train/good/157.png"
+  ],
+  [
+   61,
+   "train/good/055.png",
+   "train/good/077.png"
+  ],
+  [
+   61,
+   "train/good/216.png",
+   "train/good/217.png"
+  ],
+  [
+   58,
+   "train/good/238.png",
+   "train/good/239.png"
+  ],
+  [
+   56,
+   "train/good/141.png",
+   "train/good/241.png"
+  ],
+  [
+   56,
+   "train/good/323.png",
+   "train/good/342.png"
+  ],
+  [
+   53,
+   "train/good/136.png",
+   "train/good/138.png"
+  ],
+  [
+   53,
+   "train/good/365.png",
+   "train/good/367.png"
+  ],
+  [
+   52,
+   "train/good/022.png",
+   "train/good/024.png"
+  ],
+  [
+   52,
+   "train/good/149.png",
+   "train/good/151.png"
+  ],
+  [
+   51,
+   "train/good/192.png",
+   "train/good/193.png"
+  ],
+  [
+   50,
+   "train/good/264.png",
+   "train/good/268.png"
+  ],
+  [
+   45,
+   "train/good/357.png",
+   "train/good/358.png"
+  ],
+  [
+   44,
+   "train/good/230.png",
+   "train/good/231.png"
+  ],
+  [
+   41,
+   "train/good/156.png",
+   "train/good/159.png"
+  ],
+  [
+   38,
+   "train/good/150.png",
+   "train/good/151.png"
+  ],
+  [
+   37,
+   "train/good/263.png",
+   "train/good/274.png"
+  ],
+  [
+   37,
+   "train/good/352.png",
+   "train/good/353.png"
+  ],
+  [
+   37,
+   "train/good/356.png",
+   "train/good/358.png"
+  ],
+  [
+   34,
+   "train/good/012.png",
+   "train/good/023.png"
+  ],
+  [
+   34,
+   "train/good/087.png",
+   "train/good/089.png"
+  ],
+  [
+   34,
+   "train/good/090.png",
+   "train/good/091.png"
+  ],
+  [
+   33,
+   "train/good/264.png",
+   "train/good/265.png"
+  ],
+  [
+   31,
+   "train/good/156.png",
+   "train/good/158.png"
+  ],
+  [
+   31,
+   "train/good/156.png",
+   "train/good/160.png"
+  ],
+  [
+   29,
+   "train/good/158.png",
+   "train/good/160.png"
+  ],
+  [
+   25,
+   "train/good/334.png",
+   "train/good/372.png"
+  ],
+  [
+   23,
+   "train/good/164.png",
+   "train/good/175.png"
+  ],
+  [
+   23,
+   "train/good/187.png",
+   "train/good/190.png"
+  ],
+  [
+   21,
+   "train/good/274.png",
+   "train/good/285.png"
+  ],
+  [
+   20,
+   "train/good/100.png",
+   "train/good/104.png"
+  ],
+  [
+   20,
+   "train/good/159.png",
+   "train/good/160.png"
+  ],
+  [
+   18,
+   "train/good/137.png",
+   "train/good/138.png"
+  ],
+  [
+   18,
+   "train/good/196.png",
+   "train/good/197.png"
+  ],
+  [
+   17,
+   "train/good/109.png",
+   "train/good/111.png"
+  ],
+  [
+   17,
+   "train/good/157.png",
+   "train/good/160.png"
+  ],
+  [
+   16,
+   "train/good/105.png",
+   "train/good/106.png"
+  ],
+  [
+   16,
+   "train/good/254.png",
+   "train/good/255.png"
+  ],
+  [
+   15,
+   "train/good/060.png",
+   "train/good/063.png"
+  ],
+  [
+   15,
+   "train/good/068.png",
+   "train/good/070.png"
+  ],
+  [
+   15,
+   "train/good/109.png",
+   "train/good/112.png"
+  ],
+  [
+   15,
+   "train/good/124.png",
+   "train/good/126.png"
+  ],
+  [
+   15,
+   "train/good/187.png",
+   "train/good/188.png"
+  ],
+  [
+   13,
+   "train/good/065.png",
+   "train/good/068.png"
+  ],
+  [
+   13,
+   "train/good/334.png",
+   "train/good/350.png"
+  ],
+  [
+   13,
+   "train/good/334.png",
+   "train/good/361.png"
+  ]
+ ],
+ "uncertain": [
+  [
+   11,
+   "train/good/001.png",
+   "train/good/382.png"
+  ],
+  [
+   11,
+   "train/good/034.png",
+   "train/good/038.png"
+  ],
+  [
+   11,
+   "train/good/102.png",
+   "train/good/104.png"
+  ],
+  [
+   11,
+   "train/good/206.png",
+   "train/good/209.png"
+  ],
+  [
+   10,
+   "train/good/059.png",
+   "train/good/062.png"
+  ],
+  [
+   10,
+   "train/good/060.png",
+   "train/good/062.png"
+  ],
+  [
+   10,
+   "train/good/134.png",
+   "train/good/135.png"
+  ],
+  [
+   10,
+   "train/good/254.png",
+   "train/good/257.png"
+  ],
+  [
+   8,
+   "train/good/206.png",
+   "train/good/207.png"
+  ],
+  [
+   7,
+   "test/good/011.png",
+   "train/good/104.png"
+  ],
+  [
+   7,
+   "test/good/017.png",
+   "test/hole/003.png"
+  ],
+  [
+   7,
+   "test/good/031.png",
+   "train/good/089.png"
+  ],
+  [
+   7,
+   "test/hole/003.png",
+   "train/good/025.png"
+  ],
+  [
+   7,
+   "train/good/002.png",
+   "train/good/153.png"
+  ],
+  [
+   7,
+   "train/good/005.png",
+   "train/good/102.png"
+  ],
+  [
+   7,
+   "train/good/050.png",
+   "train/good/298.png"
+  ],
+  [
+   7,
+   "train/good/084.png",
+   "train/good/091.png"
+  ],
+  [
+   7,
+   "train/good/094.png",
+   "train/good/304.png"
+  ],
+  [
+   7,
+   "train/good/123.png",
+   "train/good/377.png"
+  ],
+  [
+   7,
+   "train/good/130.png",
+   "train/good/385.png"
+  ],
+  [
+   7,
+   "train/good/150.png",
+   "train/good/168.png"
+  ],
+  [
+   7,
+   "train/good/187.png",
+   "train/good/238.png"
+  ],
+  [
+   7,
+   "train/good/213.png",
+   "train/good/363.png"
+  ],
+  [
+   7,
+   "train/good/331.png",
+   "train/good/332.png"
+  ]
+ ],
+ "types": {
+  "train/good/003.png": "train/good",
+  "train/good/390.png": "train/good",
+  "train/good/004.png": "train/good",
+  "train/good/006.png": "train/good",
+  "train/good/007.png": "train/good",
+  "train/good/009.png": "train/good",
+  "train/good/010.png": "train/good",
+  "train/good/013.png": "train/good",
+  "train/good/012.png": "train/good",
+  "train/good/023.png": "train/good",
+  "train/good/014.png": "train/good",
+  "train/good/016.png": "train/good",
+  "train/good/017.png": "train/good",
+  "train/good/019.png": "train/good",
+  "train/good/022.png": "train/good",
+  "train/good/024.png": "train/good",
+  "train/good/028.png": "train/good",
+  "train/good/030.png": "train/good",
+  "train/good/031.png": "train/good",
+  "train/good/033.png": "train/good",
+  "train/good/036.png": "train/good",
+  "train/good/037.png": "train/good",
+  "train/good/045.png": "train/good",
+  "train/good/046.png": "train/good",
+  "train/good/047.png": "train/good",
+  "train/good/048.png": "train/good",
+  "train/good/049.png": "train/good",
+  "train/good/051.png": "train/good",
+  "train/good/052.png": "train/good",
+  "train/good/053.png": "train/good",
+  "train/good/054.png": "train/good",
+  "train/good/057.png": "train/good",
+  "train/good/055.png": "train/good",
+  "train/good/077.png": "train/good",
+  "train/good/059.png": "train/good",
+  "train/good/060.png": "train/good",
+  "train/good/061.png": "train/good",
+  "train/good/062.png": "train/good",
+  "train/good/063.png": "train/good",
+  "train/good/065.png": "train/good",
+  "train/good/067.png": "train/good",
+  "train/good/068.png": "train/good",
+  "train/good/069.png": "train/good",
+  "train/good/070.png": "train/good",
+  "train/good/071.png": "train/good",
+  "train/good/072.png": "train/good",
+  "train/good/066.png": "train/good",
+  "train/good/088.png": "train/good",
+  "train/good/073.png": "train/good",
+  "train/good/074.png": "train/good",
+  "train/good/075.png": "train/good",
+  "train/good/076.png": "train/good",
+  "train/good/078.png": "train/good",
+  "train/good/079.png": "train/good",
+  "train/good/080.png": "train/good",
+  "train/good/081.png": "train/good",
+  "train/good/083.png": "train/good",
+  "train/good/084.png": "train/good",
+  "train/good/085.png": "train/good",
+  "train/good/086.png": "train/good",
+  "train/good/087.png": "train/good",
+  "train/good/089.png": "train/good",
+  "train/good/090.png": "train/good",
+  "train/good/091.png": "train/good",
+  "train/good/092.png": "train/good",
+  "train/good/094.png": "train/good",
+  "train/good/095.png": "train/good",
+  "train/good/096.png": "train/good",
+  "train/good/097.png": "train/good",
+  "train/good/098.png": "train/good",
+  "train/good/099.png": "train/good",
+  "train/good/120.png": "train/good",
+  "train/good/100.png": "train/good",
+  "train/good/101.png": "train/good",
+  "train/good/102.png": "train/good",
+  "train/good/103.png": "train/good",
+  "train/good/104.png": "train/good",
+  "train/good/105.png": "train/good",
+  "train/good/106.png": "train/good",
+  "train/good/107.png": "train/good",
+  "train/good/108.png": "train/good",
+  "train/good/109.png": "train/good",
+  "train/good/111.png": "train/good",
+  "train/good/112.png": "train/good",
+  "train/good/113.png": "train/good",
+  "train/good/114.png": "train/good",
+  "train/good/115.png": "train/good",
+  "train/good/116.png": "train/good",
+  "train/good/117.png": "train/good",
+  "train/good/118.png": "train/good",
+  "train/good/119.png": "train/good",
+  "train/good/121.png": "train/good",
+  "train/good/122.png": "train/good",
+  "train/good/123.png": "train/good",
+  "train/good/124.png": "train/good",
+  "train/good/125.png": "train/good",
+  "train/good/126.png": "train/good",
+  "train/good/127.png": "train/good",
+  "train/good/128.png": "train/good",
+  "train/good/129.png": "train/good",
+  "train/good/131.png": "train/good",
+  "train/good/132.png": "train/good",
+  "train/good/130.png": "train/good",
+  "train/good/142.png": "train/good",
+  "train/good/136.png": "train/good",
+  "train/good/137.png": "train/good",
+  "train/good/138.png": "train/good",
+  "train/good/141.png": "train/good",
+  "train/good/241.png": "train/good",
+  "train/good/144.png": "train/good",
+  "train/good/145.png": "train/good",
+  "train/good/146.png": "train/good",
+  "train/good/147.png": "train/good",
+  "train/good/148.png": "train/good",
+  "train/good/149.png": "train/good",
+  "train/good/150.png": "train/good",
+  "train/good/151.png": "train/good",
+  "train/good/152.png": "train/good",
+  "train/good/154.png": "train/good",
+  "train/good/155.png": "train/good",
+  "train/good/161.png": "train/good",
+  "train/good/162.png": "train/good",
+  "train/good/163.png": "train/good",
+  "train/good/156.png": "train/good",
+  "train/good/157.png": "train/good",
+  "train/good/158.png": "train/good",
+  "train/good/159.png": "train/good",
+  "train/good/160.png": "train/good",
+  "train/good/164.png": "train/good",
+  "train/good/175.png": "train/good",
+  "train/good/165.png": "train/good",
+  "train/good/166.png": "train/good",
+  "train/good/167.png": "train/good",
+  "train/good/168.png": "train/good",
+  "train/good/169.png": "train/good",
+  "train/good/170.png": "train/good",
+  "train/good/172.png": "train/good",
+  "train/good/173.png": "train/good",
+  "train/good/174.png": "train/good",
+  "train/good/176.png": "train/good",
+  "train/good/177.png": "train/good",
+  "train/good/178.png": "train/good",
+  "train/good/179.png": "train/good",
+  "train/good/181.png": "train/good",
+  "train/good/180.png": "train/good",
+  "train/good/200.png": "train/good",
+  "train/good/182.png": "train/good",
+  "train/good/183.png": "train/good",
+  "train/good/184.png": "train/good",
+  "train/good/185.png": "train/good",
+  "train/good/186.png": "train/good",
+  "train/good/187.png": "train/good",
+  "train/good/188.png": "train/good",
+  "train/good/190.png": "train/good",
+  "train/good/192.png": "train/good",
+  "train/good/193.png": "train/good",
+  "train/good/194.png": "train/good",
+  "train/good/195.png": "train/good",
+  "train/good/196.png": "train/good",
+  "train/good/197.png": "train/good",
+  "train/good/198.png": "train/good",
+  "train/good/199.png": "train/good",
+  "train/good/201.png": "train/good",
+  "train/good/202.png": "train/good",
+  "train/good/203.png": "train/good",
+  "train/good/204.png": "train/good",
+  "train/good/205.png": "train/good",
+  "train/good/206.png": "train/good",
+  "train/good/207.png": "train/good",
+  "train/good/208.png": "train/good",
+  "train/good/209.png": "train/good",
+  "train/good/211.png": "train/good",
+  "train/good/242.png": "train/good",
+  "train/good/252.png": "train/good",
+  "train/good/212.png": "train/good",
+  "train/good/213.png": "train/good",
+  "train/good/214.png": "train/good",
+  "train/good/215.png": "train/good",
+  "train/good/216.png": "train/good",
+  "train/good/217.png": "train/good",
+  "train/good/220.png": "train/good",
+  "train/good/222.png": "train/good",
+  "train/good/221.png": "train/good",
+  "train/good/232.png": "train/good",
+  "train/good/223.png": "train/good",
+  "train/good/224.png": "train/good",
+  "train/good/225.png": "train/good",
+  "train/good/227.png": "train/good",
+  "train/good/228.png": "train/good",
+  "train/good/229.png": "train/good",
+  "train/good/230.png": "train/good",
+  "train/good/231.png": "train/good",
+  "train/good/233.png": "train/good",
+  "train/good/234.png": "train/good",
+  "train/good/235.png": "train/good",
+  "train/good/236.png": "train/good",
+  "train/good/237.png": "train/good",
+  "train/good/238.png": "train/good",
+  "train/good/239.png": "train/good",
+  "train/good/240.png": "train/good",
+  "train/good/243.png": "train/good",
+  "train/good/244.png": "train/good",
+  "train/good/245.png": "train/good",
+  "train/good/246.png": "train/good",
+  "train/good/247.png": "train/good",
+  "train/good/248.png": "train/good",
+  "train/good/249.png": "train/good",
+  "train/good/250.png": "train/good",
+  "train/good/253.png": "train/good",
+  "train/good/254.png": "train/good",
+  "train/good/255.png": "train/good",
+  "train/good/257.png": "train/good",
+  "train/good/258.png": "train/good",
+  "train/good/260.png": "train/good",
+  "train/good/261.png": "train/good",
+  "train/good/259.png": "train/good",
+  "train/good/262.png": "train/good",
+  "train/good/263.png": "train/good",
+  "train/good/274.png": "train/good",
+  "train/good/285.png": "train/good",
+  "train/good/264.png": "train/good",
+  "train/good/265.png": "train/good",
+  "train/good/268.png": "train/good",
+  "train/good/266.png": "train/good",
+  "train/good/267.png": "train/good",
+  "train/good/269.png": "train/good",
+  "train/good/271.png": "train/good",
+  "train/good/296.png": "train/good",
+  "train/good/316.png": "train/good",
+  "train/good/307.png": "train/good",
+  "train/good/317.png": "train/good",
+  "train/good/323.png": "train/good",
+  "train/good/342.png": "train/good",
+  "train/good/334.png": "train/good",
+  "train/good/350.png": "train/good",
+  "train/good/361.png": "train/good",
+  "train/good/372.png": "train/good",
+  "train/good/335.png": "train/good",
+  "train/good/343.png": "train/good",
+  "train/good/344.png": "train/good",
+  "train/good/346.png": "train/good",
+  "train/good/347.png": "train/good",
+  "train/good/349.png": "train/good",
+  "train/good/348.png": "train/good",
+  "train/good/351.png": "train/good",
+  "train/good/352.png": "train/good",
+  "train/good/353.png": "train/good",
+  "train/good/356.png": "train/good",
+  "train/good/357.png": "train/good",
+  "train/good/358.png": "train/good",
+  "train/good/362.png": "train/good",
+  "train/good/364.png": "train/good",
+  "train/good/365.png": "train/good",
+  "train/good/367.png": "train/good",
+  "train/good/368.png": "train/good",
+  "train/good/370.png": "train/good",
+  "train/good/371.png": "train/good",
+  "train/good/374.png": "train/good",
+  "train/good/375.png": "train/good",
+  "train/good/377.png": "train/good",
+  "train/good/378.png": "train/good",
+  "train/good/380.png": "train/good",
+  "train/good/381.png": "train/good",
+  "train/good/384.png": "train/good",
+  "train/good/387.png": "train/good",
+  "train/good/389.png": "train/good"
+ }
+}

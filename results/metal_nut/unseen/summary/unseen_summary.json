@@ -1,0 +1,143 @@
+{
+  "protocol": "B: supervised cross-validation on metal nut. Not the official MVTec AD protocol.",
+  "split_fingerprint": "086d3cd46448f869",
+  "patchcore_false_alarms": 1,
+  "hidden_types": {
+    "bent": {
+      "unseen": 25,
+      "unseen_found": 15,
+      "unseen_95_interval": [
+        0.4073912778512734,
+        0.7659694233580908
+      ],
+      "unseen_found_by_finished_models": 23,
+      "seen": 68,
+      "seen_found": 59,
+      "good": 22,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        1.1814722454179233e-17,
+        0.14865952572596122
+      ],
+      "unseen_found_at_0.5": 15,
+      "false_alarms_at_0.5": 0,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.974,
+        "rounds": [
+          0.92,
+          1.0,
+          1.0,
+          0.95,
+          1.0
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 25,
+      "mcnemar_p": 0.001953125,
+      "mcnemar_p_holm": 0.005859375,
+      "patchcore_helps": true
+    },
+    "color": {
+      "unseen": 22,
+      "unseen_found": 11,
+      "unseen_95_interval": [
+        0.3072180469247956,
+        0.6927819530752043
+      ],
+      "unseen_found_by_finished_models": 16,
+      "seen": 71,
+      "seen_found": 64,
+      "good": 22,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        1.1814722454179233e-17,
+        0.14865952572596122
+      ],
+      "unseen_found_at_0.5": 12,
+      "false_alarms_at_0.5": 0,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.893,
+        "rounds": [
+          1.0,
+          0.84,
+          1.0,
+          0.875,
+          0.75
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 22,
+      "mcnemar_p": 0.0009765625,
+      "mcnemar_p_holm": 0.00390625,
+      "patchcore_helps": true
+    },
+    "flip": {
+      "unseen": 23,
+      "unseen_found": 23,
+      "unseen_95_interval": [
+        0.8568788745827373,
+        1.0
+      ],
+      "unseen_found_by_finished_models": 23,
+      "seen": 70,
+      "seen_found": 63,
+      "good": 22,
+      "false_alarms": 0,
+      "false_alarm_95_interval": [
+        1.1814722454179233e-17,
+        0.14865952572596122
+      ],
+      "unseen_found_at_0.5": 23,
+      "false_alarms_at_0.5": 0,
+      "roc_auc_unseen_against_good": {
+        "mean": 1.0,
+        "rounds": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "conclusion": "works well",
+      "patchcore_found": 23,
+      "mcnemar_p": 1.0,
+      "mcnemar_p_holm": 1.0,
+      "patchcore_helps": false
+    },
+    "scratch": {
+      "unseen": 23,
+      "unseen_found": 17,
+      "unseen_95_interval": [
+        0.5352960945624944,
+        0.8745155411075103
+      ],
+      "unseen_found_by_finished_models": 22,
+      "seen": 70,
+      "seen_found": 64,
+      "good": 22,
+      "false_alarms": 1,
+      "false_alarm_95_interval": [
+        0.008069219301147859,
+        0.21798489499518056
+      ],
+      "unseen_found_at_0.5": 17,
+      "false_alarms_at_0.5": 1,
+      "roc_auc_unseen_against_good": {
+        "mean": 0.8965,
+        "rounds": [
+          0.92,
+          1.0,
+          1.0,
+          0.5625,
+          1.0
+        ]
+      },
+      "conclusion": "works partly",
+      "patchcore_found": 22,
+      "mcnemar_p": 0.0625,
+      "mcnemar_p_holm": 0.125,
+      "patchcore_helps": false
+    }
+  }
+}

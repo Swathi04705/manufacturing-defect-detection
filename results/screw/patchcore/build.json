@@ -1,0 +1,52 @@
+{
+  "protocol": "A: official MVTec AD protocol. Only good training images are learned from.",
+  "method": "PatchCore, WideResNet-50",
+  "settings": {
+    "image_size": 224,
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "patch_size": 3,
+    "dimensions": 1024,
+    "memory_share": 0.01,
+    "projection": 128,
+    "starting_points": 10,
+    "smoothing": 4,
+    "threshold_percentile": 95,
+    "seed": 42
+  },
+  "pictures": {
+    "benchmark": {
+      "image_size": 256,
+      "crop": 224
+    },
+    "decision": {
+      "image_size": 224,
+      "crop": null
+    }
+  },
+  "list_fingerprint": "df7e045a4c10cdd9",
+  "images": {
+    "benchmark": 320,
+    "decision": 256,
+    "calibration": 64,
+    "left_out": 0
+  },
+  "patches": {
+    "benchmark": 2508,
+    "decision": 2007
+  },
+  "threshold": 2.8752479553222656,
+  "threshold_position": 62,
+  "expected_false_alarm_rate": 0.046153846153846156,
+  "minutes": 2.7,
+  "device": "mps",
+  "memory_use": {
+    "gpu_memory_peak_gb": 1.64,
+    "process_memory_peak_gb": 1.45,
+    "available_before_gb": 4.5,
+    "available_lowest_gb": 3.51,
+    "swap_change_gb": 0.0
+  }
+}

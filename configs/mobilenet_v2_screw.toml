@@ -1,0 +1,31 @@
+# Settings for MobileNetV2 on screw (supervised cross-validation, protocol B).
+# Everything except the split and the augmentation is the same as in mobilenet_v2_pilot.toml.
+
+[experiment]
+name = "mobilenet_v2_screw"
+round = 1        # replaced by the script for each of the 5 rounds
+seed = 42
+
+[split]
+fingerprint = "dad9863e1b535c5b"   # filled in when the split is approved; the code stops if the file differs
+
+[data]
+image_size = 224
+batch_size = 8
+
+[augmentation]        # applied to training images only: random quarter turns and small light changes
+brightness = 0.1      # up to 10% darker or brighter
+contrast = 0.1        # never mirrored, because that reverses the direction of the thread
+
+[phase1]              # only the new classification layer learns
+epochs = 5
+learning_rate = 1e-3
+
+[phase2]              # the last feature blocks learn as well, more slowly
+max_epochs = 25
+learning_rate = 1e-4
+first_trainable_block = 14   # MobileNetV2 has feature blocks 0 to 18
+patience = 7                 # stop after this many epochs without a lower validation loss
+
+[optimiser]           # AdamW
+weight_decay = 1e-4

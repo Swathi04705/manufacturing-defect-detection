@@ -1,0 +1,357 @@
+{
+  "device": "mps",
+  "torch": "2.8.0",
+  "failed": [],
+  "models": [
+    {
+      "case": "original test (untrained, eval mode)",
+      "required": false,
+      "passed": false,
+      "gpu": {
+        "probability_difference": 1.4602574760491649e-08,
+        "probability_spread": 1.1424827750516897e-10,
+        "similarity": 0.7428588889829231,
+        "relative_error": 0.7418957011536459,
+        "worst_layer": "features.17.conv.1.1.bias",
+        "worst_similarity": 0.3910983480639033,
+        "layers_compared": 17
+      },
+      "cpu_float32": {
+        "probability_difference": 1.4602574760491649e-08,
+        "probability_spread": 1.1424827750516897e-10,
+        "similarity": 0.9999999999969604,
+        "relative_error": 2.5246856694537273e-06,
+        "worst_layer": "features.17.conv.3.bias",
+        "worst_similarity": 0.9999999999913012,
+        "layers_compared": 17
+      }
+    },
+    {
+      "case": "untrained, training mode",
+      "required": true,
+      "passed": true,
+      "gpu": {
+        "probability_difference": 3.4525691083864274e-07,
+        "probability_spread": 0.046327276485509716,
+        "similarity": 0.9999651570217781,
+        "relative_error": 0.008386814384746215,
+        "worst_layer": "features.5.conv.3.weight",
+        "worst_similarity": 0.9999207553104774,
+        "layers_compared": 96
+      },
+      "cpu_float32": {
+        "probability_difference": 3.4525691083864274e-07,
+        "probability_spread": 0.046327276485509716,
+        "similarity": 0.9999661944618453,
+        "relative_error": 0.008575916548182967,
+        "worst_layer": "features.1.conv.0.1.weight",
+        "worst_similarity": 0.9999005852043836,
+        "layers_compared": 96
+      }
+    },
+    {
+      "case": "trained, training mode",
+      "required": true,
+      "passed": true,
+      "gpu": {
+        "probability_difference": 2.4247562402379685e-08,
+        "probability_spread": 0.9995309902686228,
+        "similarity": 0.9999967402181504,
+        "relative_error": 0.0025533988707308764,
+        "worst_layer": "features.0.0.weight",
+        "worst_similarity": 0.9999926944517163,
+        "layers_compared": 108
+      },
+      "cpu_float32": {
+        "probability_difference": 2.4247562402379685e-08,
+        "probability_spread": 0.9995309902686228,
+        "similarity": 0.9999970424024095,
+        "relative_error": 0.0024343328726158593,
+        "worst_layer": "features.1.conv.0.1.weight",
+        "worst_similarity": 0.9999931720822415,
+        "layers_compared": 108
+      }
+    },
+    {
+      "case": "trained, eval mode",
+      "required": true,
+      "passed": true,
+      "gpu": {
+        "probability_difference": 9.848781863386336e-07,
+        "probability_spread": 0.9802318614448882,
+        "similarity": 0.9999961584848778,
+        "relative_error": 0.0028121913924427197,
+        "worst_layer": "features.15.conv.0.0.weight",
+        "worst_similarity": 0.9999631413141432,
+        "layers_compared": 135
+      },
+      "cpu_float32": {
+        "probability_difference": 1.4291099270646868e-06,
+        "probability_spread": 0.9802318614448882,
+        "similarity": 0.999994770229107,
+        "relative_error": 0.003326355226808377,
+        "worst_layer": "features.15.conv.0.0.weight",
+        "worst_similarity": 0.999966909574986,
+        "layers_compared": 135
+      }
+    }
+  ],
+  "layers": [
+    {
+      "layer": "convolution",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 7.478076976450382e-08,
+          "input gradient": 1.0320303772540141e-07,
+          "weight gradient": 4.1794984153419336e-07
+        },
+        "cpu_float32": {
+          "output": 7.478076976450382e-08,
+          "input gradient": 1.0320303772540141e-07,
+          "weight gradient": 1.4150518894523523e-06
+        }
+      }
+    },
+    {
+      "layer": "depthwise convolution",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 5.47919157698009e-08,
+          "input gradient": 5.7272555979760786e-08,
+          "weight gradient": 1.1676330622676129e-07
+        },
+        "cpu_float32": {
+          "output": 5.2769713904723594e-08,
+          "input gradient": 6.174369908617151e-08,
+          "weight gradient": 1.9046320846749132e-07
+        }
+      }
+    },
+    {
+      "layer": "strided depthwise convolution",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 5.5103750072384664e-08,
+          "input gradient": 3.371737010913902e-08,
+          "weight gradient": 9.2173220285777e-08
+        },
+        "cpu_float32": {
+          "output": 4.917141566601304e-08,
+          "input gradient": 3.88683875135812e-08,
+          "weight gradient": 1.378398072930108e-07
+        }
+      }
+    },
+    {
+      "layer": "batch norm, training mode",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 4.2540340376727695e-08,
+          "input gradient": 5.686010739059505e-08,
+          "weight gradient": 1.614086241842817e-07,
+          "bias gradient": 1.3182729124737243e-07
+        },
+        "cpu_float32": {
+          "output": 4.52377726195868e-08,
+          "input gradient": 5.0043314641944394e-08,
+          "weight gradient": 2.8212202930941917e-07,
+          "bias gradient": 2.8676015479451853e-07
+        }
+      }
+    },
+    {
+      "layer": "batch norm, eval mode",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 2.6247698314209305e-08,
+          "input gradient": 2.6304121258454218e-08,
+          "weight gradient": 1.565317455922763e-07,
+          "bias gradient": 1.4476448432673528e-07
+        },
+        "cpu_float32": {
+          "output": 2.6247698314209305e-08,
+          "input gradient": 2.6304121258454218e-08,
+          "weight gradient": 3.251672551431935e-07,
+          "bias gradient": 2.658274412626029e-07
+        }
+      }
+    },
+    {
+      "layer": "ReLU6",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 0.0,
+          "input gradient": 0.0
+        },
+        "cpu_float32": {
+          "output": 0.0,
+          "input gradient": 0.0
+        }
+      }
+    },
+    {
+      "layer": "average pooling",
+      "input_scale": 1.0,
+      "required": true,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 1.0519595793427455e-07,
+          "input gradient": 2.2558741795103525e-08
+        },
+        "cpu_float32": {
+          "output": 1.0981224812685178e-07,
+          "input gradient": 2.2558741795103525e-08
+        }
+      }
+    },
+    {
+      "layer": "convolution",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 7.430753779596415e-08,
+          "input gradient": 1.0385619675648465e-07,
+          "weight gradient": 3.973201456226095e-07
+        },
+        "cpu_float32": {
+          "output": 7.430753779596415e-08,
+          "input gradient": 1.0385619675648465e-07,
+          "weight gradient": 1.2639461743942372e-06
+        }
+      }
+    },
+    {
+      "layer": "depthwise convolution",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 5.461400784443497e-08,
+          "input gradient": 5.680701646846024e-08,
+          "weight gradient": 1.0620070259760373e-07
+        },
+        "cpu_float32": {
+          "output": 5.2806077163971104e-08,
+          "input gradient": 6.176998898729619e-08,
+          "weight gradient": 1.823876269514126e-07
+        }
+      }
+    },
+    {
+      "layer": "strided depthwise convolution",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 5.496253764140028e-08,
+          "input gradient": 3.38632341560443e-08,
+          "weight gradient": 9.18366121825037e-08
+        },
+        "cpu_float32": {
+          "output": 4.8636517658165646e-08,
+          "input gradient": 3.9549000391087505e-08,
+          "weight gradient": 1.4608424135210146e-07
+        }
+      }
+    },
+    {
+      "layer": "batch norm, training mode",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 6.628667876389436e-08,
+          "input gradient": 1.5451415270260848e-07,
+          "weight gradient": 2.4313166392525367e-07,
+          "bias gradient": 8.218171343467991e-08
+        },
+        "cpu_float32": {
+          "output": 5.53827132391661e-08,
+          "input gradient": 5.63622919286057e-08,
+          "weight gradient": 2.072177746683945e-07,
+          "bias gradient": 2.944533511324501e-07
+        }
+      }
+    },
+    {
+      "layer": "batch norm, eval mode",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 2.6261659085703235e-08,
+          "input gradient": 2.6380770332890866e-08,
+          "weight gradient": 6.398928715113891e-08,
+          "bias gradient": 1.1475786311262439e-07
+        },
+        "cpu_float32": {
+          "output": 2.6261659085703235e-08,
+          "input gradient": 2.6380770332890866e-08,
+          "weight gradient": 2.3951349058112253e-07,
+          "bias gradient": 2.411569323669322e-07
+        }
+      }
+    },
+    {
+      "layer": "ReLU6",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 0.0,
+          "input gradient": 0.0
+        },
+        "cpu_float32": {
+          "output": 0.0,
+          "input gradient": 0.0
+        }
+      }
+    },
+    {
+      "layer": "average pooling",
+      "input_scale": 1e-08,
+      "required": false,
+      "passed": true,
+      "errors": {
+        "gpu": {
+          "output": 1.08467017773369e-07,
+          "input gradient": 2.870498026943737e-08
+        },
+        "cpu_float32": {
+          "output": 1.1940377914214157e-07,
+          "input gradient": 2.870498026943737e-08
+        }
+      }
+    }
+  ],
+  "images_per_second": {
+    "device": 21.0,
+    "cpu": 4.7
+  }
+}

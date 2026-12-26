@@ -1,0 +1,25 @@
+{
+ "seed": 42,
+ "folds": 5,
+ "same_part": "texture agreement of at least 0.89 (0.89 for flipped nuts)",
+ "blocks": 0,
+ "repeated_parts": [
+  [
+   "train/good/004.png",
+   "train/good/123.png"
+  ],
+  [
+   "train/good/053.png",
+   "train/good/173.png"
+  ],
+  [
+   "train/good/068.png",
+   "train/good/292.png"
+  ]
+ ],
+ "archive": {
+  "file": "screw.tar.xz",
+  "bytes": 195344332,
+  "sha256": "0a27a365a21e472d19b9fb48cb8e4002b49fabe083bff7f4c16fa57d78154f10"
+ }
+}

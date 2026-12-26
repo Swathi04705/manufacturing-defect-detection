@@ -1,0 +1,33 @@
+# Settings for the one-fold MobileNetV2 pilot (supervised cross-validation, protocol B).
+# Each run saves a copy of this file, so every result can be traced to its settings.
+
+[experiment]
+name = "mobilenet_v2_pilot"
+round = 1        # which of the 5 rounds to run
+seed = 42
+
+[split]
+fingerprint = "687eb6f36342ad13"   # the approved split; the code stops if the file differs
+
+[data]
+image_size = 224   # the size used in the hardware checkpoint
+batch_size = 8     # peaked at 1.15 GB of GPU memory in the hardware checkpoint
+
+[augmentation]     # applied to training images only
+flip = true        # horizontal and vertical, each with a 50% chance
+rotation = 180     # largest rotation in degrees, either way; the nuts lie at any angle
+brightness = 0.1   # up to 10% darker or brighter
+contrast = 0.1
+
+[phase1]           # only the new classification layer learns
+epochs = 5
+learning_rate = 1e-3
+
+[phase2]           # the last feature blocks learn as well, more slowly
+max_epochs = 25
+learning_rate = 1e-4
+first_trainable_block = 14   # MobileNetV2 has feature blocks 0 to 18
+patience = 7                 # stop after this many epochs without a lower validation loss
+
+[optimiser]        # AdamW
+weight_decay = 1e-4

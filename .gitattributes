@@ -1,0 +1,7 @@
+# Keep line endings consistent across operating systems
+* text=auto eol=lf
+
+# Images are binary files
+*.png binary
+*.jpg binary
+*.jpeg binary

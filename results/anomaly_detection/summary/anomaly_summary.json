@@ -1,0 +1,89 @@
+{
+  "protocol": "A: official MVTec AD protocol",
+  "method": "PatchCore, WideResNet-50",
+  "settings": {
+    "image_size": 224,
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "patch_size": 3,
+    "dimensions": 1024,
+    "memory_share": 0.01,
+    "projection": 128,
+    "starting_points": 10,
+    "smoothing": 4,
+    "threshold_percentile": 95,
+    "seed": 42
+  },
+  "image_level": {
+    "auroc": 1.0,
+    "auroc_95_interval": [
+      1.0,
+      1.0
+    ],
+    "threshold": 4.3131608963012695,
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion": {
+      "true_good": 40,
+      "false_alarm": 0,
+      "missed_defect": 0,
+      "found_defect": 70
+    }
+  },
+  "pixel_level": {
+    "auroc": 0.9888312244182264,
+    "pro": 0.9555435350664003,
+    "regions": 131
+  },
+  "types": {
+    "crack": {
+      "images": 18,
+      "patchcore": 18,
+      "patchcore_95_interval": [
+        0.8241154494176252,
+        1.0
+      ],
+      "classifier_type_hidden": 14,
+      "classifier_all_types": 18,
+      "mcnemar_p_against_type_hidden": 0.125
+    },
+    "cut": {
+      "images": 17,
+      "patchcore": 17,
+      "patchcore_95_interval": [
+        0.8156763396284354,
+        1.0
+      ],
+      "classifier_type_hidden": 17,
+      "classifier_all_types": 17,
+      "mcnemar_p_against_type_hidden": 1.0
+    },
+    "hole": {
+      "images": 18,
+      "patchcore": 18,
+      "patchcore_95_interval": [
+        0.8241154494176252,
+        1.0
+      ],
+      "classifier_type_hidden": 17,
+      "classifier_all_types": 18,
+      "mcnemar_p_against_type_hidden": 1.0
+    },
+    "print": {
+      "images": 17,
+      "patchcore": 17,
+      "patchcore_95_interval": [
+        0.8156763396284354,
+        1.0
+      ],
+      "classifier_type_hidden": 5,
+      "classifier_all_types": 17,
+      "mcnemar_p_against_type_hidden": 0.00048828125
+    }
+  },
+  "helps_with_unknown_type": true
+}

@@ -1,0 +1,80 @@
+{
+  "protocol": "A: official MVTec AD protocol. Only good training images are learned from.",
+  "decision": {
+    "threshold": 2.8752479553222656,
+    "accuracy": 0.54375,
+    "precision": 0.9791666666666666,
+    "recall": 0.3949579831932773,
+    "f1": 0.562874251497006,
+    "confusion": {
+      "true_good": 40,
+      "false_alarm": 1,
+      "missed_defect": 72,
+      "found_defect": 47
+    }
+  },
+  "conclusion": "works partly",
+  "recall_95_interval": [
+    0.31173322544666904,
+    0.48475265555781155
+  ],
+  "false_alarm_rate_95_interval": [
+    0.004318420270716478,
+    0.12595347011678087
+  ],
+  "benchmark": {
+    "auroc": 0.9682311949169912,
+    "auroc_95_interval": [
+      0.9370721459315433,
+      0.9918015986882558
+    ],
+    "pixel_level": {
+      "auroc": 0.9825786483929926,
+      "pro": 0.9107003502431303,
+      "regions": 134,
+      "outside_the_crop": []
+    }
+  },
+  "published_reference": {
+    "auroc": 0.964,
+    "pixel_auroc": 0.992,
+    "pro": 0.971
+  },
+  "types": {
+    "manipulated_front": {
+      "found": 2,
+      "images": 24,
+      "auroc": 0.9806910569105691,
+      "pixel_auroc": 0.9912021515990801,
+      "pro": 0.9727753339733485
+    },
+    "scratch_head": {
+      "found": 6,
+      "images": 24,
+      "auroc": 0.9796747967479674,
+      "pixel_auroc": 0.9964841403793768,
+      "pro": 0.9885321019007695
+    },
+    "scratch_neck": {
+      "found": 22,
+      "images": 25,
+      "auroc": 0.9980487804878049,
+      "pixel_auroc": 0.9989590315116618,
+      "pro": 0.9950874370823445
+    },
+    "thread_side": {
+      "found": 3,
+      "images": 23,
+      "auroc": 0.8907741251325557,
+      "pixel_auroc": 0.9289010197805457,
+      "pro": 0.7128127336664529
+    },
+    "thread_top": {
+      "found": 14,
+      "images": 23,
+      "auroc": 0.9883351007423118,
+      "pixel_auroc": 0.9976651728160413,
+      "pro": 0.9917985835447598
+    }
+  }
+}

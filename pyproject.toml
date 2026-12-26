@@ -1,0 +1,24 @@
+[project]
+name = "defect-detection"
+version = "0.1.0"
+description = "Manufacturing defect detection: environment and hardware checkpoint"
+requires-python = "==3.12.*"
+# Direct dependencies only. Exact versions of everything, including indirect
+# dependencies, are recorded with checksums in uv.lock.
+dependencies = [
+    "torch==2.8.0",        # training framework (includes the MPS backend)
+    "torchvision==0.23.0", # MobileNetV2 and image transforms; official pair for torch 2.8.0
+    "numpy==2.2.6",        # synthetic image generation
+    "pillow==11.3.0",      # reading and writing image files
+    "psutil==7.0.0",       # measuring memory and swap
+    "certifi",             # HTTPS certificates for the two small downloads
+    "opencv-python-headless==4.12.0.88",
+    "matplotlib==3.10.7",
+    "streamlit==1.69.0",
+]
+
+[tool.uv]
+package = false                     # scripts, not an installable library
+required-version = "==0.14.0"       # the uv version these files were tested with
+python-preference = "only-managed"  # never use Apple, Homebrew or Anaconda Python
+environments = ["sys_platform == 'darwin' and platform_machine == 'arm64'"]

@@ -1,0 +1,80 @@
+{
+  "protocol": "B: supervised cross-validation on screw. Not the official MVTec AD protocol.",
+  "split_fingerprint": "dad9863e1b535c5b",
+  "pooled": {
+    "accuracy": 0.725,
+    "precision": 0.987012987012987,
+    "recall": 0.6386554621848739,
+    "f1": 0.7755102040816326,
+    "confusion": {
+      "true_good": 40,
+      "false_alarm": 1,
+      "missed_defect": 43,
+      "found_defect": 76
+    }
+  },
+  "recall_95_interval": [
+    0.5492559860401527,
+    0.7193826510339328
+  ],
+  "false_alarm_rate_95_interval": [
+    0.004318420270716478,
+    0.12595347011678087
+  ],
+  "conclusion": "works partly",
+  "rounds": {
+    "accuracy": {
+      "mean": 0.7241324535679375,
+      "sd": 0.11285862406003201
+    },
+    "precision": {
+      "mean": 0.9833333333333332,
+      "sd": 0.03726779962499651
+    },
+    "recall": {
+      "mean": 0.6384057971014493,
+      "sd": 0.13442834656897568
+    },
+    "f1": {
+      "mean": 0.7691147521012882,
+      "sd": 0.1084468967883507
+    },
+    "roc_auc": {
+      "mean": 0.9221970611916264,
+      "sd": 0.05540196808362359
+    }
+  },
+  "defects_found_by_type": {
+    "manipulated_front": [
+      7,
+      24
+    ],
+    "scratch_head": [
+      20,
+      24
+    ],
+    "scratch_neck": [
+      22,
+      25
+    ],
+    "thread_side": [
+      11,
+      23
+    ],
+    "thread_top": [
+      16,
+      23
+    ]
+  },
+  "note": "This experiment was added after the PatchCore result on screw was known. Its rules were set before training.",
+  "next_to_patchcore": {
+    "patchcore_found": 47,
+    "classifier_found": 76,
+    "defects": 119,
+    "patchcore_false_alarms": 1,
+    "classifier_false_alarms": 1,
+    "good": 41,
+    "mcnemar_p": 1.5374090196473844e-05,
+    "classifier_finds_more": true
+  }
+}

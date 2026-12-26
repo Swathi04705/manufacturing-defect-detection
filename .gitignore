@@ -1,0 +1,67 @@
+# Files that Git must leave out of the repository.
+# A line that starts with ! brings a file back in.
+
+# 1. Python environment and tools
+/.venv/
+/.uv/
+/.tools/
+/uv-installer.sh
+__pycache__/
+*.pyc
+
+# 2. Dataset: MVTec AD, CC BY-NC-SA 4.0
+/data/
+*.tar.xz
+
+# 3. Trained models and other large files
+/models/
+*.pt
+*.pth
+*.npz
+*.zip
+
+# 4. Results: keep tables, settings and summaries; exclude images by default
+/results/**/*.png
+/results/**/*.jpg
+/results/**/*.jpeg
+
+# These nine approved charts are allowed back in
+!/results/mobilenet_v2_pilot/summary/test_confusion.png
+!/results/metal_nut/five_fold/summary/test_confusion.png
+!/results/screw/five_fold/summary/test_confusion.png
+!/results/unseen_defects/summary/unseen_summary.png
+!/results/metal_nut/unseen/summary/unseen_summary.png
+!/results/screw/unseen/summary/unseen_summary.png
+!/results/anomaly_detection/summary/anomaly_scores.png
+!/results/metal_nut/patchcore/summary/anomaly_scores.png
+!/results/screw/patchcore/summary/anomaly_scores.png
+
+# 5. Working files that teammates do not need
+*.log
+/results/**/pair_scores.json
+/results/**/pair_texture.json
+/parts/hazelnut_checksums.txt
+/results_original/
+
+# 6. Passwords and keys
+.env
+.env.*
+*.pem
+*.key
+/.streamlit/secrets.toml
+
+# 7. Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 8. Detailed experiment runs: retain locally, publish compact summaries
+/results/**/round[0-9]*/
+/results/**/hidden_*/
+
+# 9. Local hardware checkpoint outputs
+/results/*checkpoint_probe.pt
+/results/*gradcam.png
+/results/real.json
+/results/synthetic.json

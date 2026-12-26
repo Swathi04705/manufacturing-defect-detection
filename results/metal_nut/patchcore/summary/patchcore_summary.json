@@ -1,0 +1,73 @@
+{
+  "protocol": "A: official MVTec AD protocol. Only good training images are learned from.",
+  "decision": {
+    "threshold": 3.875896453857422,
+    "accuracy": 0.9826086956521739,
+    "precision": 0.989247311827957,
+    "recall": 0.989247311827957,
+    "f1": 0.989247311827957,
+    "confusion": {
+      "true_good": 21,
+      "false_alarm": 1,
+      "missed_defect": 1,
+      "found_defect": 92
+    }
+  },
+  "conclusion": "works well",
+  "recall_95_interval": [
+    0.9415794088135158,
+    0.9980994069020442
+  ],
+  "false_alarm_rate_95_interval": [
+    0.008069219301147859,
+    0.21798489499518056
+  ],
+  "benchmark": {
+    "auroc": 0.9965786901270772,
+    "auroc_95_interval": [
+      0.9882697947214076,
+      1.0
+    ],
+    "pixel_level": {
+      "auroc": 0.9826495333580915,
+      "pro": 0.9351175850478494,
+      "regions": 131,
+      "outside_the_crop": []
+    }
+  },
+  "published_reference": {
+    "auroc": 0.997,
+    "pixel_auroc": 0.984,
+    "pro": 0.912
+  },
+  "types": {
+    "bent": {
+      "found": 25,
+      "images": 25,
+      "auroc": 1.0,
+      "pixel_auroc": 0.9942260721233459,
+      "pro": 0.9746551779818804
+    },
+    "color": {
+      "found": 22,
+      "images": 22,
+      "auroc": 1.0,
+      "pixel_auroc": 0.9935146125934583,
+      "pro": 0.983598965307535
+    },
+    "flip": {
+      "found": 23,
+      "images": 23,
+      "auroc": 1.0,
+      "pixel_auroc": 0.9809427568776993,
+      "pro": 0.9398899402988363
+    },
+    "scratch": {
+      "found": 22,
+      "images": 23,
+      "auroc": 0.9861660079051383,
+      "pixel_auroc": 0.9715763202237747,
+      "pro": 0.9279590077269977
+    }
+  }
+}

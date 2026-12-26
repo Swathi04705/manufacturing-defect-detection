@@ -1,0 +1,1450 @@
+{
+ "name": "PlantVillage pilot subset (bell pepper leaves)",
+ "source": "https://github.com/spMohanty/PlantVillage-Dataset",
+ "commit": "7f7ecc7e1eaca78107e3affe7cb5abd9427e139a",
+ "licence": "CC BY-SA 3.0 (stated on the authors' Hugging Face dataset card)",
+ "citation": "Mohanty, Hughes and Salathe (2016), Using deep learning for image-based plant disease detection, Frontiers in Plant Science 7, doi:10.3389/fpls.2016.01419",
+ "base_url": "https://raw.githubusercontent.com/spMohanty/PlantVillage-Dataset/7f7ecc7e1eaca78107e3affe7cb5abd9427e139a/",
+ "images": [
+  {
+   "path": "raw/color/Pepper,_bell___healthy/5a204a79-b860-4364-a3c3-df8f67751eb8___JR_HL 8748.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::154.0",
+   "split": "train",
+   "sha256": "f24cdec50611a7a391e57e6bd5420681241d432eec2c5c35c544249b4e2db003",
+   "bytes": 19284,
+   "file": "normal_f24cdec50611.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/2e9037ac-b030-4837-bf2f-56b89c4b66bf___JR_HL 7603.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::32.0",
+   "split": "train",
+   "sha256": "9a77781387b87fa3fcd783ce71085732fa40b79033752c13e2c4b0d28ac7fb7e",
+   "bytes": 14670,
+   "file": "normal_9a77781387b8.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/f6cf7e4b-5a82-4383-818d-f68c887fb2c2___JR_HL 7746.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::50.0",
+   "split": "train",
+   "sha256": "1abee06c0356647d5f9fa2990966c301f05ea7ba29042db0168aebb8d19d33f0",
+   "bytes": 12312,
+   "file": "normal_1abee06c0356.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/9ec19588-69dc-438b-b257-7a987ff403e2___JR_HL 8621.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::137.0",
+   "split": "train",
+   "sha256": "49214a2a15f28156b8c15f45d6c88b1a25f983f4037aa82341c59b6ec497d902",
+   "bytes": 13134,
+   "file": "normal_49214a2a15f2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/d37f4830-1504-4052-b4ec-501d170d3e83___JR_HL 8107.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::82.0",
+   "split": "train",
+   "sha256": "985051809657aa4dbfb96888307cc55a901e6a3a75af643a051a0925c8060dd7",
+   "bytes": 16927,
+   "file": "normal_985051809657.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/994996ff-e8dc-4aa4-86e6-bb348e24a9f2___JR_HL 8004.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::72.0",
+   "split": "train",
+   "sha256": "5e72882b0655737d94fdfe8450592f2402a89848672bca39c79bc9cdafef200f",
+   "bytes": 15767,
+   "file": "normal_5e72882b0655.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/35f2cedd-7967-4ae8-9e69-c86a8cd0c20d___JR_HL 7579.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::30.0",
+   "split": "train",
+   "sha256": "6b49a0f20b0aba2d5811d3ed6a3152b5a5e57005cf47ca3d4346b6552cbfc839",
+   "bytes": 16014,
+   "file": "normal_6b49a0f20b0a.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/4dae1983-04d3-44f9-a226-e94f256677e0___JR_HL 8355.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::109.0",
+   "split": "train",
+   "sha256": "ef35889a4cc81dd21094785e5205c3dffe496a85ce7dbea4af6f314c1256f646",
+   "bytes": 20058,
+   "file": "normal_ef35889a4cc8.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/f3d4b7d4-cc6d-478e-8255-e653ffe8a79c___JR_HL 8029.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::75.0",
+   "split": "train",
+   "sha256": "7a96e141a6c8459d5d9d1fed96c63ba71521c0b85da010a9f935e3ae8e8be50d",
+   "bytes": 18061,
+   "file": "normal_7a96e141a6c8.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/2c8dc060-822b-4027-afb0-ed2284ff471b___JR_HL 8800.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::159.0",
+   "split": "train",
+   "sha256": "8abdaae8e5066981c73be579e470acc3dacee6f7c1b644c0498d28ffc88a614a",
+   "bytes": 20918,
+   "file": "normal_8abdaae8e506.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/0119205b-cfac-4322-be37-dcc401fcfa11___JR_HL 8527.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::126.0",
+   "split": "train",
+   "sha256": "00d9351d29db6033c4f2f9d11d8b16113d539e84b479149e345cd0d7dd4a6840",
+   "bytes": 16581,
+   "file": "normal_00d9351d29db.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/c2ea8ee9-836a-4c76-8101-7708a35f2717___JR_HL 7733.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::49.0",
+   "split": "train",
+   "sha256": "9b4090915e5b02dc8fbe2210639b4a48c89a26468582b8c5a77b76eb9b703670",
+   "bytes": 13029,
+   "file": "normal_9b4090915e5b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/bc26417b-5859-42cb-9d6a-4b96f3dfa9f9___JR_HL 8176.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::90.0",
+   "split": "train",
+   "sha256": "f3e06563172070b3a13d01d84ece8ffa4ae5650ce554e01b46b2e7110a1f86dc",
+   "bytes": 21636,
+   "file": "normal_f3e065631720.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/2f9b8f31-1d11-4559-9899-cfe9f92bcc2c___JR_HL 8406.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::115.0",
+   "split": "train",
+   "sha256": "bb3680156066ee988fc63b1277295013bde72eb4b69e242f45f365bcc14179cd",
+   "bytes": 17830,
+   "file": "normal_bb3680156066.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/46ee2cd9-3312-43de-928e-6b9de2f01e82___JR_HL 7658.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::40.0",
+   "split": "train",
+   "sha256": "f00c7897642ba9c8aa817909a627154a2e17d82c78c636a5ce0d1e1731f2da39",
+   "bytes": 12345,
+   "file": "normal_f00c7897642b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/594d63cf-a655-4d53-a5e4-d38857d91a67___JR_HL 7853.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::60.0",
+   "split": "train",
+   "sha256": "fef6a4815d25bebf9092b5c81f1947c4959f01f39e66dffdc18b66b7551f5ed4",
+   "bytes": 12763,
+   "file": "normal_fef6a4815d25.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/95944721-a036-4912-b2ac-28b0014a029b___JR_HL 5807.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::1.0",
+   "split": "train",
+   "sha256": "519791f0e34834a2cd763a5431ff211c66626bf264d73c7ffef70b5023a1a595",
+   "bytes": 10354,
+   "file": "normal_519791f0e348.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/4bb66ce9-f62e-40e5-b25c-42e5aa2bcd89___JR_HL 8396.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::114.0",
+   "split": "train",
+   "sha256": "f61d573cf3a997a9eee4b4071704f3b6b9127adc41c2154f994858c76b0ac6d3",
+   "bytes": 15068,
+   "file": "normal_f61d573cf3a9.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/681d3ccb-7653-4f08-a483-f80e3d7724df___JR_HL 8688.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::146.0",
+   "split": "train",
+   "sha256": "90d24fe8cdfb30c39fc6cbedaa912ff3cee057eef7116fef7a6694deb2cc2880",
+   "bytes": 10540,
+   "file": "normal_90d24fe8cdfb.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/4e9af7bf-96f5-4973-8470-0db94ef8e375___JR_HL 7896.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::62.0",
+   "split": "train",
+   "sha256": "df4cf913e770f4806d614c55f6f5d036701943fa0d2ac3d5387ef895a435a81b",
+   "bytes": 19127,
+   "file": "normal_df4cf913e770.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/f460de9c-14ab-4bac-8cb6-b25c958ae78f___JR_HL 8596.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::133.0",
+   "split": "train",
+   "sha256": "e3a33e52f9d3b11a1ce92a7dc0174d216145539b122b953423e75e8a2f3502a8",
+   "bytes": 13227,
+   "file": "normal_e3a33e52f9d3.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/3350cc79-a559-4204-aade-92eb31916006___JR_HL 8901.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::164.0",
+   "split": "train",
+   "sha256": "042d7bbd5f935b02c10f4728a5cba214261ea68ee9e4efba81b8f780b5c763c3",
+   "bytes": 21160,
+   "file": "normal_042d7bbd5f93.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/1aa25bab-008c-4114-9832-096d81592dd9___JR_HL 7992.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::70.0",
+   "split": "train",
+   "sha256": "a7d44ad173f6d143007cebaae0f7fd54e95595247bd14d0ac5518b84035cdd31",
+   "bytes": 16535,
+   "file": "normal_a7d44ad173f6.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/978258d9-3b2f-4368-80aa-3288d2e40b7f___JR_HL 7632.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::37.0",
+   "split": "train",
+   "sha256": "b4ba02a329e38bc20d323e499f20049139c79ffa77bb0767b4144a9b4ade048e",
+   "bytes": 15255,
+   "file": "normal_b4ba02a329e3.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/ea93aae5-e9b7-4740-aae6-0ad442b36765___JR_HL 8277.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::100.0",
+   "split": "train",
+   "sha256": "20fe68e10159c898c09ee275b71e7bce142af4c851aa0e356e6f3ec76a7cf9a7",
+   "bytes": 15227,
+   "file": "normal_20fe68e10159.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/32c5b4b4-9380-4ea6-90fb-099e569c7390___JR_HL 8413.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::116.0",
+   "split": "train",
+   "sha256": "a62816544b7f8e99ed0b9cbfbfec6739adeda4a864b76ebc44903c3909bf529b",
+   "bytes": 19144,
+   "file": "normal_a62816544b7f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/c3b2554c-1408-445d-8f08-fae1b240b930___JR_HL 5956.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::19.0",
+   "split": "train",
+   "sha256": "cf13457c89fb08e70d2c7c1385b5f3d62c1c210d2d6fdd73f2221834fd366260",
+   "bytes": 17600,
+   "file": "normal_cf13457c89fb.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/9b3b71d1-ad33-4512-8dd2-a7277ef83588___JR_HL 5843.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::5.0",
+   "split": "train",
+   "sha256": "e2526c37e306f734a036f9ef258752ce84a7993fd006eb26d5775d0535231e4e",
+   "bytes": 16883,
+   "file": "normal_e2526c37e306.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/24eb97a4-6671-48dd-96f7-3f2c86e80e21___JR_HL 5928.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::16.0",
+   "split": "train",
+   "sha256": "3ef977fa4834f2eb454201cedfa2f51be0cab6459f295ba5704371d8d9938ccf",
+   "bytes": 16636,
+   "file": "normal_3ef977fa4834.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/547251ae-ce0c-423b-8d1f-afec4f2eb7bd___JR_HL 8227.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::95.0",
+   "split": "train",
+   "sha256": "f294a275c0e9ceb93d2e95b78d23b874d0731d907540a3b27e41fe6c4e45da19",
+   "bytes": 20765,
+   "file": "normal_f294a275c0e9.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/d5164fae-b799-4dcd-b66d-1e7643bb0fc3___JR_HL 8215.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::94.0",
+   "split": "train",
+   "sha256": "708a286e20992df09130e41573890cef9666123aaa444f5b29a3100477fc0cd4",
+   "bytes": 14234,
+   "file": "normal_708a286e2099.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/674a896b-ff59-42df-8ffb-1f422c2084aa___JR_HL 8089.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::80.0",
+   "split": "train",
+   "sha256": "5cedffef0d02cbac740f8a0ec6355ba05f2f43eb01ce6daa52af2f42f2a59479",
+   "bytes": 15537,
+   "file": "normal_5cedffef0d02.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/b66d486a-9cc5-448a-8e5d-ff2b6ca718d4___JR_HL 7756.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::52.0",
+   "split": "train",
+   "sha256": "34430a1603b57081286bcbafec73943f6a16249c26fa4acdbfa798b588d4a5c2",
+   "bytes": 13039,
+   "file": "normal_34430a1603b5.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/5dd09f16-7e45-45ed-804f-236f210c3e60___JR_HL 8289.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::101.0",
+   "split": "train",
+   "sha256": "180fcdd3a606f11625d47a3f20e20ddf5e85c479b08fee7d9021fe23df9e9b6c",
+   "bytes": 14430,
+   "file": "normal_180fcdd3a606.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/6ca296db-0f5c-4002-bbb9-ef4a4d60aea7___JR_HL 5847.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::6.0",
+   "split": "train",
+   "sha256": "040da292d65becfda68643109d8cd3eeddfbdd35063f7d3c48edda1f5f358273",
+   "bytes": 18122,
+   "file": "normal_040da292d65b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/cf20e2a9-f2d3-41de-8950-6fb1c8fc2875___JR_HL 8707.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::148.0",
+   "split": "train",
+   "sha256": "c441115adbde2cfc0a0ce0cf45515f3bfa4de50c90f294f104506935bc3a9020",
+   "bytes": 22764,
+   "file": "normal_c441115adbde.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/8a5ccd09-d957-4522-ae9e-54a101e569e8___JR_HL 8543.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::128.0",
+   "split": "train",
+   "sha256": "0bce039af2ce6e23833d7f306747d88016f0dd13ec398f5e4d9434978b9b07b7",
+   "bytes": 20459,
+   "file": "normal_0bce039af2ce.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/d7840b85-45be-4dc2-8135-d3aea938dcf5___JR_HL 5942.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::18.0",
+   "split": "train",
+   "sha256": "4f997ce5777697afce33dc8b126e9e637a098eb6f2a9476f648ec94576a90b28",
+   "bytes": 15684,
+   "file": "normal_4f997ce57776.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/705ed2b5-efe8-48eb-8f95-3274d0841027___JR_HL 8368.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::111.0",
+   "split": "train",
+   "sha256": "a57c6018fdb43236c7c9d5e2bec2bd745b8696453a1a5a794f1a1cb3c3234022",
+   "bytes": 17877,
+   "file": "normal_a57c6018fdb4.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/77258bf8-fd4e-4e5f-ae6c-9efbaa6b343e___JR_HL 8115.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::83.0",
+   "split": "train",
+   "sha256": "749792bddc280b270a14e73856d3cfba747fb4d2340f5b4abb71311acd526e52",
+   "bytes": 19285,
+   "file": "normal_749792bddc28.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/a92580d4-0c78-42d8-9808-a0d698b12c50___JR_HL 8698.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::147.0",
+   "split": "train",
+   "sha256": "1aa0c3f93544ec0212e612f8785fbc87ad7eb0c51473cd23669b66a7a415c7aa",
+   "bytes": 15981,
+   "file": "normal_1aa0c3f93544.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/cecbb89b-d8d9-4dbf-bf01-99021523c945___JR_HL 8629.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::138.0",
+   "split": "train",
+   "sha256": "e66701d5a02256508779eb68cb62333e9e28c7592c41e3014ca5d27a32257375",
+   "bytes": 15083,
+   "file": "normal_e66701d5a022.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/80351989-5dc7-487b-abcc-3a561ec6e5d8___JR_HL 8774.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::156.0",
+   "split": "train",
+   "sha256": "3b4e677b32b3fc39670a5871d86252561843ece3ac7abe3a2d91ea50fc256ecd",
+   "bytes": 21034,
+   "file": "normal_3b4e677b32b3.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/dc7bc940-f9ee-48ae-82da-3e8921e8b298___JR_HL 5831.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::4.0",
+   "split": "train",
+   "sha256": "4d091ae30e6f1f0bbf299600de1613c7b9587cc37ade608534746ad5c5b0f790",
+   "bytes": 17896,
+   "file": "normal_4d091ae30e6f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/173f3720-282c-4c32-a63a-bd239d06a0fe___JR_HL 8664.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::143.0",
+   "split": "train",
+   "sha256": "afd8043d3d34af9ef9bcca4f5b2302667e96c5ddbbd9a8749226d3676f7c79c1",
+   "bytes": 8947,
+   "file": "normal_afd8043d3d34.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/6c0c92fd-591b-4ecf-90b0-0eec3513dce3___JR_HL 8788.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::158.0",
+   "split": "train",
+   "sha256": "611cf4fc146522d71043e6e9a39be64caa5149fa44212d3950b3e099e901b26c",
+   "bytes": 15166,
+   "file": "normal_611cf4fc1465.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/933e660d-55cf-4383-992d-48612e53bbd8___JR_HL 7624.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::35.0",
+   "split": "train",
+   "sha256": "c3d416fedb3b457917a802259ec9dbe3ee0d866005c3ce1cfdeb1c44b5040b6a",
+   "bytes": 16209,
+   "file": "normal_c3d416fedb3b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/5576e4e0-56d8-4919-b5c3-dbde06afd143___JR_HL 7800.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::55.0",
+   "split": "train",
+   "sha256": "139d124239bda25dae89ec9cb47222cb8ef370654b65bc1e8e46623ae955733e",
+   "bytes": 12321,
+   "file": "normal_139d124239bd.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/9cba3cb9-ae33-4809-b502-aa0611885127___JR_HL 8780.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::157.0",
+   "split": "train",
+   "sha256": "dd98dfe72ffb887e5d1d330dad35b84c621849b5a00a94e1745147f73f091840",
+   "bytes": 20176,
+   "file": "normal_dd98dfe72ffb.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/1bbdce5c-a65c-4ddc-81b7-6f80e6254734___JR_HL 8387.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::113.0",
+   "split": "train",
+   "sha256": "b84f7ec608f03a83043b75095d64ede8e2f62050b939dfcd9fa8611c8702e5c8",
+   "bytes": 17617,
+   "file": "normal_b84f7ec608f0.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/68b76639-b167-41e6-919b-06d15b84fbbd___JR_HL 6002.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::25.0",
+   "split": "train",
+   "sha256": "d1ee7e3a05c190b9da6c1d0a8da3b965a6f7819b4c842ce27859a20c7679cc97",
+   "bytes": 15512,
+   "file": "normal_d1ee7e3a05c1.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/d670dc7a-8f79-477b-8cb3-170466f71667___JR_HL 8848.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::161.0",
+   "split": "train",
+   "sha256": "62b06f946f022197e831c754a279a466ca9c6e1cf28a46fa8ca792a2d7e6a0fa",
+   "bytes": 19320,
+   "file": "normal_62b06f946f02.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/707da75e-4924-4033-b141-e8a391f39741___JR_HL 5853.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::7.0",
+   "split": "train",
+   "sha256": "a65a04295528936151f121a8eb3de2fffc4579dba33dfc84bd4ba3d8c4285c51",
+   "bytes": 15183,
+   "file": "normal_a65a04295528.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/01d03cb9-4505-458c-a6dc-648dedccd71a___JR_HL 8474.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::121.0",
+   "split": "train",
+   "sha256": "bad42fc0dd32828ae1eecf67faba2b03297d12525b40ac083e9e30cce68b4c0d",
+   "bytes": 13798,
+   "file": "normal_bad42fc0dd32.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/32aa6f21-cdb9-41a8-8135-cd07c9341b25___JR_HL 5961.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::20.0",
+   "split": "train",
+   "sha256": "ada470ba14059016c4e99259007ca5f1e299008108d2c7c5dce70005f771e26a",
+   "bytes": 15589,
+   "file": "normal_ada470ba1405.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/f5e369a3-421e-43b9-ab00-840e7535a5eb___JR_HL 8076.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::79.0",
+   "split": "train",
+   "sha256": "4e5e7375c80622a074ec8b5618591a9138ac864468726177f9c53dec82e05738",
+   "bytes": 13878,
+   "file": "normal_4e5e7375c806.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/1bb25702-cb7c-4ff1-9f08-41153553fd58___JR_HL 8364.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::110.0",
+   "split": "val",
+   "sha256": "cdcf77a05c40cde515a8b64f5ddc7d1a39903ec579b13acf719bc7fb744739b2",
+   "bytes": 17283,
+   "file": "normal_cdcf77a05c40.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/4855c282-3d4b-4bd7-a1c5-81461ad75e9d___JR_HL 7675.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::42.0",
+   "split": "val",
+   "sha256": "1898e0379e829215e1f5421cabcfcfab4ea5ab7facdda9fa3d273bbfbfaf6168",
+   "bytes": 13876,
+   "file": "normal_1898e0379e82.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/2f070e21-3a24-435f-9122-10fb62f44c16___JR_HL 5824.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::3.0",
+   "split": "val",
+   "sha256": "42cbbc5163a88730b7538caa896ec4c03bbc80ccccd095adbc9b3cb2c447894e",
+   "bytes": 16341,
+   "file": "normal_42cbbc5163a8.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/002f87b7-e1a5-49e5-a422-bb423630ded5___JR_HL 8068.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::78.0",
+   "split": "val",
+   "sha256": "cbbafd4449715c98e67e2d081dbe24e70ada529fa3d699314dc7dd11486fe024",
+   "bytes": 15807,
+   "file": "normal_cbbafd444971.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/c7734cb9-7080-41b1-b003-3c39149dd55f___JR_HL 8573.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::131.0",
+   "split": "val",
+   "sha256": "1da60889d6271bc1eb79f389c29851eee6cf13cf50ff43808181ef80e1d13dd2",
+   "bytes": 14440,
+   "file": "normal_1da60889d627.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/642b5af2-4c78-4fa9-ba88-e9e60b505416___JR_HL 8743.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::153.0",
+   "split": "val",
+   "sha256": "c6aec9aa029723b2f016211afc16bcf3d7f5796d0d5724dc6f0612384cfb8eb1",
+   "bytes": 19686,
+   "file": "normal_c6aec9aa0297.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/bab8a6f8-4810-4152-8ab0-79d928f8b948___JR_HL 7823.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::58.0",
+   "split": "val",
+   "sha256": "b34a7018a0aad303be6a1fa18f4b37f337df5319a0c6732e2d3abe748e68c2b2",
+   "bytes": 16304,
+   "file": "normal_b34a7018a0aa.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/961610a9-e440-4e41-960f-386f1c7cf1ec___JR_HL 8488.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::123.0",
+   "split": "val",
+   "sha256": "00e808ca4cd22bc3cb5a39c9d86d7d373b138ac067ca9f8dd4c14e0e57c2e98b",
+   "bytes": 17389,
+   "file": "normal_00e808ca4cd2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/c8337e7c-809b-4038-98c6-3144d1838c59___JR_HL 7686.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::44.0",
+   "split": "val",
+   "sha256": "8a8705d18aadc7f94d5e1b7b5b0293a8e3ae7f4a10d6fd315f7dec92ac24d006",
+   "bytes": 17556,
+   "file": "normal_8a8705d18aad.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/5f4577b0-b161-4839-8556-cdbd49303e30___JR_HL 5941.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::17.0",
+   "split": "val",
+   "sha256": "0d1a25f1d0ba88ec5abc4db9a616558ca0ce14f11775f669564235333c24fe1a",
+   "bytes": 15790,
+   "file": "normal_0d1a25f1d0ba.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/87917281-a780-4d64-81d2-3fa100c6782d___JR_HL 8685.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::145.0",
+   "split": "val",
+   "sha256": "d083b83ab76ce1b192bc6c5fc5d80f3310e3dd16a025e4cc15df0728c288b3cf",
+   "bytes": 12334,
+   "file": "normal_d083b83ab76c.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/9e0133d9-bd97-40cc-8968-c786c229c6bb___JR_HL 8017.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::74.0",
+   "split": "val",
+   "sha256": "b8c592f8366c7cf2445c7984fd723239a232e4b915d96c7bc19b37dce730891f",
+   "bytes": 15812,
+   "file": "normal_b8c592f8366c.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/96d849a9-9448-4832-980a-b4b7ec1a32ae___JR_HL 8293.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::102.0",
+   "split": "val",
+   "sha256": "0f66780af16cd82e235836755c2573814384bb67e06e2cf6f3e56378fdab1a03",
+   "bytes": 13419,
+   "file": "normal_0f66780af16c.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/7e0a7a50-371a-40f5-9d0a-4402c4ab6e93___JR_HL 7936.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::66.0",
+   "split": "val",
+   "sha256": "0cdd5d641f9fe31e42319f1472647c00adcb7b4a1695ecd7e9093be66b4f0b4e",
+   "bytes": 11865,
+   "file": "normal_0cdd5d641f9f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/fc18f16b-d707-4811-ad96-445590b4346f___JR_HL 5870.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::9.0",
+   "split": "val",
+   "sha256": "3db87bc52d20fa4b19d952ed7122238a36e4127c42b8d44359705f1c5376714c",
+   "bytes": 16130,
+   "file": "normal_3db87bc52d20.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/882f3f71-6ff3-42ce-9aa1-bad47c7b18f3___JR_HL 8615.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::136.0",
+   "split": "val",
+   "sha256": "09b7daa1e4c42d2531dcdbc9d691cfb269276006c510e85bff172ea8318fc30b",
+   "bytes": 15400,
+   "file": "normal_09b7daa1e4c4.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/df911e7c-0200-4e05-9076-6c40141bcbab___JR_HL 8273.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::99.0",
+   "split": "val",
+   "sha256": "fb3bffba31aa3a4e3d901188d4d8d67f386d3d9e1942bcf334cad9ed441dd7d6",
+   "bytes": 14343,
+   "file": "normal_fb3bffba31aa.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/e921cedb-b111-45d5-9dce-ce03a785fd27___JR_HL 7994.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::71.0",
+   "split": "val",
+   "sha256": "006f697ca10babd2fa2e04e6ccfcb2218825aa4819472af9c05eacb7b4b4821e",
+   "bytes": 15487,
+   "file": "normal_006f697ca10b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/78f06e4b-4bfa-4b29-bdbd-56fde223ff4e___JR_HL 7976.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::69.0",
+   "split": "val",
+   "sha256": "47ec2b79a08ce1d208ecbebf478c646a8b7327a5cb9a6e0d986a33ab15216c11",
+   "bytes": 21933,
+   "file": "normal_47ec2b79a08c.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/48f5f336-54af-4415-be68-d23b38fcdd42___JR_HL 7631.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::36.0",
+   "split": "val",
+   "sha256": "734e9a6134ab3f74136db29e4183bc2efacce3beeff3817d11adbfed9e59f60c",
+   "bytes": 13520,
+   "file": "normal_734e9a6134ab.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/68a8b022-1f2d-4546-957f-a69aa11f0e39___JR_HL 8122.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::84.0",
+   "split": "val",
+   "sha256": "40dbd288ec2c5ad916c9c013ae39f758554e98b3f9b797a39304ae9d5bbe7fb8",
+   "bytes": 25964,
+   "file": "normal_40dbd288ec2c.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/06f73502-5694-494a-b3cd-d4bf7bf75172___JR_HL 7692.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::45.0",
+   "split": "val",
+   "sha256": "11523afa07d93bf4371be442ad7e83d4013eb4648c6bedd5c1e9859451756fa0",
+   "bytes": 15689,
+   "file": "normal_11523afa07d9.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/c6dfe386-62c3-464d-8815-2a6c08531d11___JR_HL 8538.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::127.0",
+   "split": "val",
+   "sha256": "b6575ad3a88052033246ec3a37f65471b9a89df0dbd32c195960dc33858cf55b",
+   "bytes": 17211,
+   "file": "normal_b6575ad3a880.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___healthy/70ca0253-15fc-4525-8a78-65c813bd2992___JR_HL 7807.JPG",
+   "label": "normal",
+   "leaf": "Pepper,_bell___healthy:::56.0",
+   "split": "val",
+   "sha256": "dbed6dfe654216f6ee1f8f27dedc5e4733ac0a953dec79bbaf20e2f3bd13046e",
+   "bytes": 15006,
+   "file": "normal_dbed6dfe6542.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/d598dca9-3560-44d7-ac84-7dc1eeb72655___NREC_B.Spot 9121.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::70.0",
+   "split": "train",
+   "sha256": "925d5e1d912d50624d568c43901a3755ca822947bf0c80a19debcc82e12345a2",
+   "bytes": 19727,
+   "file": "defective_925d5e1d912d.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/4aa16bda-c8f4-40b1-9f68-16bc936e6e9e___JR_B.Spot 3157.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_5.0",
+   "split": "train",
+   "sha256": "ed9cec11b88f13e3c5386eac8e70614e983718a797a973daad96dd7efb6f96cb",
+   "bytes": 13690,
+   "file": "defective_ed9cec11b88f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/04d46cfb-9cc8-4083-82af-ca2bb57c8182___NREC_B.Spot 1814.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::8.0",
+   "split": "train",
+   "sha256": "3432a54ccc1578147099c8978c852faa39cff4f8007328449dbd4cc11fe58149",
+   "bytes": 19068,
+   "file": "defective_3432a54ccc15.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/6b8b1a3d-4dd3-42a3-bebb-062d43d45a34___NREC_B.Spot 9204.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::90.0",
+   "split": "train",
+   "sha256": "96908172ed84007ace2ba56cb1720516e315755b0868f4788d9b6368bf0508d5",
+   "bytes": 20308,
+   "file": "defective_96908172ed84.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/84e67357-edd8-445d-9c49-32b1c5d5deeb___JR_B.Spot 8921.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_43.0",
+   "split": "train",
+   "sha256": "ab70630518ba393184694651cce4efd58106c99e824634428f2f3f153eb48480",
+   "bytes": 18295,
+   "file": "defective_ab70630518ba.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/0694ee73-2dbc-4583-9d2d-2b053ef0475b___NREC_B.Spot 1798.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::4.0",
+   "split": "train",
+   "sha256": "90579cb8df97c030b30b3e5e2cd134c8b97c7196a4e19757d477bb3798791d41",
+   "bytes": 18928,
+   "file": "defective_90579cb8df97.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/8295d0d3-a2b8-4f32-ac02-7e0ee8f75406___NREC_B.Spot 1790.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::2.0",
+   "split": "train",
+   "sha256": "5771d10d3c2b8296471312550f555179a1fc7f2e7bf9db6866fd5aaf2e01c691",
+   "bytes": 19538,
+   "file": "defective_5771d10d3c2b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/35833444-02ab-4d4a-a7b7-76757ef56e59___JR_B.Spot 8839.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_30.0",
+   "split": "train",
+   "sha256": "e1cdcf940a8f199ba0ddf4dbbab26ff94408f52e2c060e356c0d141a1d690861",
+   "bytes": 19379,
+   "file": "defective_e1cdcf940a8f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/5577c999-dcb2-473a-8455-9972b4ff19ea___NREC_B.Spot 9205.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::91.0",
+   "split": "train",
+   "sha256": "4ae222a27774758eb8aaa35ac09af9531155fa4457d1ae0fe0e4530fabdb1cf4",
+   "bytes": 16656,
+   "file": "defective_4ae222a27774.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/141a46fa-9293-4810-9cf6-b329346f8fb2___JR_B.Spot 8995.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_56.0",
+   "split": "train",
+   "sha256": "879cae39a56cedf604c6aabef04a087dc606a31c16f6f55eb174df3841a48a55",
+   "bytes": 18543,
+   "file": "defective_879cae39a56c.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/9184edd2-6056-4da1-aaeb-bc9dc92d5247___NREC_B.Spot 9155.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::78.0",
+   "split": "train",
+   "sha256": "89127406694445452e284846fc7f119c8e5386a67263804ae301f2d3e5cc1512",
+   "bytes": 19392,
+   "file": "defective_891274066944.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/d6ec81e9-4a00-4b62-9e45-0d4fde6a5c68___NREC_B.Spot 1850.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::17.0",
+   "split": "train",
+   "sha256": "e0bd4dd5e246a257a9d930cce38ae17135daf32691c7dc5fbebfe4205ed80e77",
+   "bytes": 19864,
+   "file": "defective_e0bd4dd5e246.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/61764b09-9bb9-44b3-af94-d3408045b7c3___NREC_B.Spot 1891.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::27.0",
+   "split": "train",
+   "sha256": "efab7aa185ed23907e3353e43fcd563006950db730b876898c9ccb6fc6b48d09",
+   "bytes": 19003,
+   "file": "defective_efab7aa185ed.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/0e57b44f-bb06-43ec-8688-5a7985b461e7___JR_B.Spot 8970.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_52.0",
+   "split": "train",
+   "sha256": "70fa01e4706d6328f9d73f2bb126c529b8da9727c3eb1d1fbe62b9efd67e4fa5",
+   "bytes": 11791,
+   "file": "defective_70fa01e4706d.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/3b03d630-d2a3-4c76-9c95-0783b50895d8___NREC_B.Spot 9168.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::81.0",
+   "split": "train",
+   "sha256": "e4156e4a1e143529c8a5fc43f1d0ad1ab0c0bcdbab442467064b5c9c3a7a5803",
+   "bytes": 14390,
+   "file": "defective_e4156e4a1e14.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/e0a37710-24b7-4b37-878c-537906b6b6e5___JR_B.Spot 3318.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_19.0",
+   "split": "train",
+   "sha256": "f849e0ecac494309fdfa44198e7d38fec4d7049cf5f1f345a307eeed8cd8d46b",
+   "bytes": 17367,
+   "file": "defective_f849e0ecac49.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/490afec2-acdf-4b61-b137-43d43285817c___JR_B.Spot 8949.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_48.0",
+   "split": "train",
+   "sha256": "567d2bc87b2187840ef2ec5a5a3cf80120c26c1c8bc271e917fe5b1edc03e575",
+   "bytes": 17610,
+   "file": "defective_567d2bc87b21.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/ef606668-5aae-4600-a788-1834b6bc3f49___NREC_B.Spot 1804.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::5.0",
+   "split": "train",
+   "sha256": "345b1d6115e6e4764a7633e86e5163147f35c436a6f2738fe10aaf054c0170eb",
+   "bytes": 18467,
+   "file": "defective_345b1d6115e6.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/5f1731b8-21ee-43d8-a019-8591428f4e3e___JR_B.Spot 9003.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_58.0",
+   "split": "train",
+   "sha256": "b370b3630e0668ead47009d5d245ec2500ae013a0c13f188dc2e6dae532afa05",
+   "bytes": 15080,
+   "file": "defective_b370b3630e06.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/45820fd3-e954-4baf-85cb-23175212dc0d___JR_B.Spot 8844.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_31.0",
+   "split": "train",
+   "sha256": "1cc11b17f5c2360c00b29ed42e8c78f9421c890254ddaf1baba453e0ea75a997",
+   "bytes": 17523,
+   "file": "defective_1cc11b17f5c2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/ba89789a-d506-48d5-964b-41f5815d46b1___JR_B.Spot 3352.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_23.0",
+   "split": "train",
+   "sha256": "d1c6eb8e76fff38e5547c6c731e50ee19454bc645dec1b930041e40693ab08b6",
+   "bytes": 25766,
+   "file": "defective_d1c6eb8e76ff.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/f3cc0f80-ee73-47d4-b084-fd811ebe0206___NREC_B.Spot 1917.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::33.0",
+   "split": "train",
+   "sha256": "e15c866b3adc041230b5fff91cfdb7b87a54fc72daeaa98dfdfa03018907c4f3",
+   "bytes": 20507,
+   "file": "defective_e15c866b3adc.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/1092e87d-5d66-43cd-8344-43b393d86065___NREC_B.Spot 9244.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::100.0",
+   "split": "train",
+   "sha256": "6b306210b9f5447a3dc97043d38216f854aec515e3e96d5d6db87be4d01744de",
+   "bytes": 20984,
+   "file": "defective_6b306210b9f5.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/47773ddb-e400-4a5d-87ec-ce711044c31e___NREC_B.Spot 9235.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::98.0",
+   "split": "train",
+   "sha256": "37d6a8e76019a583ca92e955bb43b4cc8e26e1c0e2650e4138e8c7a4c2e39510",
+   "bytes": 19713,
+   "file": "defective_37d6a8e76019.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/65d4487f-5ee0-4925-8e7f-ba4a61c76750___NREC_B.Spot 9070.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::57.0",
+   "split": "train",
+   "sha256": "594ee4cc38b5146e1d4b4c5def3f94ff8eed332faa2f54c2cf92dd93c786d80d",
+   "bytes": 15754,
+   "file": "defective_594ee4cc38b5.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/45cfd1ee-052e-43ef-93ff-ae392eedd726___NREC_B.Spot 9084.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::60.0",
+   "split": "train",
+   "sha256": "d5eda0f783dfca9a686909c34c5b239c99ffb2aaaf86686db3af1c4d8fe0d289",
+   "bytes": 16917,
+   "file": "defective_d5eda0f783df.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/84c56927-7b27-4cc8-88d1-d4cd544cabe4___NREC_B.Spot 9185.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::86.0",
+   "split": "train",
+   "sha256": "5e6b07a70e5765f27b5edf4253317c418a08f94040c7221418028af9d023a213",
+   "bytes": 19185,
+   "file": "defective_5e6b07a70e57.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/14a96020-2720-43c5-8638-e70b90ebd573___JR_B.Spot 9039.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_64.0",
+   "split": "train",
+   "sha256": "09263a07b34633261bc81cd719f648bf070e422ccf44ec04cc792d59e9e78d00",
+   "bytes": 16241,
+   "file": "defective_09263a07b346.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/fc3f58b8-c3e1-446e-8e46-316e308aa6aa___JR_B.Spot 3293.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_17.0",
+   "split": "train",
+   "sha256": "9620d8268be60426174b1e81556c2487ac8acf2d6795ea4002dfb1ad3b6ce9ec",
+   "bytes": 18350,
+   "file": "defective_9620d8268be6.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/4ed61fe2-848f-40a3-ba6d-e81b0564bfec___JR_B.Spot 8865.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_34.0",
+   "split": "train",
+   "sha256": "301d6d5ea2ebd5812bb83b30579fc4569b47dda16f79ab82e05bbdf0de0016b5",
+   "bytes": 17436,
+   "file": "defective_301d6d5ea2eb.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/6b70a53a-c5b9-47bc-8cb6-5b848a01af0b___NREC_B.Spot 1929.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::36.0",
+   "split": "train",
+   "sha256": "a06865f6d66bf9b54ffc13d5e091b5cc3cc321ee2bd0c58a82ff48aac5c458c7",
+   "bytes": 18737,
+   "file": "defective_a06865f6d66b.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/41da62b7-c3af-4604-aaa5-c457356e04bd___JR_B.Spot 9034.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_63.0",
+   "split": "train",
+   "sha256": "2c7f502e2bb979fbb67d9f27825c6c50c03ea5c6195ccb3c3ea490e4f46c3422",
+   "bytes": 15702,
+   "file": "defective_2c7f502e2bb9.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/8a30d4c5-0065-4981-aee2-2f4cb7ac22ae___NREC_B.Spot 1887.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::26.0",
+   "split": "train",
+   "sha256": "cbcaf598511a86ed3677c7e2c3a8c99f33fb9c315ace740515502f957c307dae",
+   "bytes": 18812,
+   "file": "defective_cbcaf598511a.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/41410a16-32af-4080-92a7-fd2869d5b48d___JR_B.Spot 9085.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_72.0",
+   "split": "train",
+   "sha256": "a9c073feb1d7c872432d00b3b42f47195d6acd9a11587a19f0e2e3fe47d0a18f",
+   "bytes": 17195,
+   "file": "defective_a9c073feb1d7.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/c21c9506-e89f-4ff4-b9f1-7a666de39f50___NREC_B.Spot 9078.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::59.0",
+   "split": "train",
+   "sha256": "7088010f8d0980f893e8c5c2ce6fceb35ce2e8da28dcaae88cb9b9bd14d16bea",
+   "bytes": 19586,
+   "file": "defective_7088010f8d09.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/36223df9-bc20-4672-8938-6f1f60fb4a0e___NREC_B.Spot 1873.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::22.0",
+   "split": "train",
+   "sha256": "db87ba9f9094d60426ac8203f4299f054d026c3bf6de13d1b9e5fee5b01df7aa",
+   "bytes": 19442,
+   "file": "defective_db87ba9f9094.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/48a7cf31-19e0-45ba-89c1-7887afa0bdd4___JR_B.Spot 9095.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_73.0",
+   "split": "train",
+   "sha256": "0c0bf39caae2eda1a3876721e49b50d785435b5960131d8d58317fb89427dd07",
+   "bytes": 16211,
+   "file": "defective_0c0bf39caae2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/0d524d59-fb02-481b-9034-64f1de0da914___NREC_B.Spot 9060.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::54.0",
+   "split": "train",
+   "sha256": "4124e13e3f7a4a8e2f554f50bdbc5b8f0df9081976b801123f90e635bae89f7f",
+   "bytes": 18882,
+   "file": "defective_4124e13e3f7a.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/7882ce4f-9820-4e9f-978f-ccd7d1c75e16___NREC_B.Spot 1968.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::46.0",
+   "split": "train",
+   "sha256": "b6795e2749f521c9b5269cf060326a8d34c9e37975ef5999ef5615dca4c9b04a",
+   "bytes": 16100,
+   "file": "defective_b6795e2749f5.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/971daa99-7eea-4163-9a1e-3eebd7081f0e___JR_B.Spot 3271.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_14.0",
+   "split": "train",
+   "sha256": "3659cf945ec84bf5acd5786d4ddffffd70846847b5f2446a739552bf77898a9b",
+   "bytes": 25557,
+   "file": "defective_3659cf945ec8.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/56a3748f-881d-4adb-ab0a-85b5cc6883a9___NREC_B.Spot 9180.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::84.0",
+   "split": "train",
+   "sha256": "f6983690847f2fa9cb9a61b44407a3a9dbc9e6a1ee4f5aea744d6aa6dd8e0214",
+   "bytes": 18716,
+   "file": "defective_f6983690847f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/968ac529-2487-4400-b495-423d49d69831___NREC_B.Spot 9238.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::99.0",
+   "split": "train",
+   "sha256": "db5de166dbb783fc1c1fb221cfc27e66c7ac514800f4d7d9aa049d4abdfb2823",
+   "bytes": 13766,
+   "file": "defective_db5de166dbb7.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/42ef264d-f255-4674-885a-0921a0e7f649___JR_B.Spot 9022.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_61.0",
+   "split": "train",
+   "sha256": "e8a9c89a8bf27bdbdcee8fb0750388c5d6c6d7b60a052ac0db643ae9fc8f0bc2",
+   "bytes": 17586,
+   "file": "defective_e8a9c89a8bf2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/bd4af3cd-1124-4b3e-b5b9-c58ab11266b6___JR_B.Spot 9013.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_59.0",
+   "split": "train",
+   "sha256": "6ca4ddc5ca4ff61a3cc92e17c7e54e4916f4846d305cc385caa1b4a63bd6c4a7",
+   "bytes": 18277,
+   "file": "defective_6ca4ddc5ca4f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/84d20d35-2bd6-4bab-aa96-d4dcc402dcf0___NREC_B.Spot 9228.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::96.0",
+   "split": "train",
+   "sha256": "b093047f1ab239c9436cd230877117d1b20c769b57382b3e77f78b4d01bc96e0",
+   "bytes": 19316,
+   "file": "defective_b093047f1ab2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/e2baac0d-0b5c-4e1d-90d9-70a8d6a6855b___JR_B.Spot 9015.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_60.0",
+   "split": "train",
+   "sha256": "aa5b4e095f5f83e13e0d042858afd2df207049f15ae93f8a984f047f492eb857",
+   "bytes": 18301,
+   "file": "defective_aa5b4e095f5f.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/e489dca9-08c5-4765-8b2e-8e690c38597d___JR_B.Spot 8899.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_40.0",
+   "split": "train",
+   "sha256": "d1f8b616efa2a281a8319f7243ee7736cbf116ec66719843686a745ee1642fb7",
+   "bytes": 19151,
+   "file": "defective_d1f8b616efa2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/bcbca73b-22a6-40e4-ba78-8bfe313665ff___JR_B.Spot 8894.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_39.0",
+   "split": "train",
+   "sha256": "0e93b43826c82f2448d5b95b7eaab0ebeb9a01b870cef1f58eec1e5185f29ab9",
+   "bytes": 16915,
+   "file": "defective_0e93b43826c8.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/ffa3b1df-49c6-4fd2-9ec5-1ca5eb175797___JR_B.Spot 3254.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_13.0",
+   "split": "train",
+   "sha256": "f6435e19aaf91b964af20c726d46095ea402fab1b90b57c74fc2b417d3fee105",
+   "bytes": 19368,
+   "file": "defective_f6435e19aaf9.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/ab10eb3c-cf6e-49bf-a220-2a7d3ffdb717___NREC_B.Spot 1961.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::44.0",
+   "split": "train",
+   "sha256": "ae1d076711c296ac2d6710660bed1fddc86924a389ac4a4bd1aa033acdcbf994",
+   "bytes": 19823,
+   "file": "defective_ae1d076711c2.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/28f23e77-e556-40c8-8bc2-835227732de2___JR_B.Spot 8848.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_32.0",
+   "split": "train",
+   "sha256": "21e53561c251f2d91ca2bfa8174e32a85d2016348d1d1b1c8df746f25e5026b5",
+   "bytes": 17691,
+   "file": "defective_21e53561c251.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/7beb562a-e1b0-40a2-8b44-fd892051da87___JR_B.Spot 8989.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_55.0",
+   "split": "train",
+   "sha256": "b0eaea7accf4dff5851fd6f60a315456bae1384d7bae045ce59b8ed8b7ddbc06",
+   "bytes": 18870,
+   "file": "defective_b0eaea7accf4.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/2c13c040-2ce6-47c5-899c-8146cd774f79___NREC_B.Spot 1976.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::48.0",
+   "split": "train",
+   "sha256": "2bcf512262ea2bd08753bb98bb0cfc117074136aae190c3347b3f2dca2bf79c7",
+   "bytes": 20095,
+   "file": "defective_2bcf512262ea.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/795a0fc6-b2cc-41b8-b42b-88ce395b4186___NREC_B.Spot 1937.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::38.0",
+   "split": "train",
+   "sha256": "891f07da8850ff0ca7144eb10276ddd96e271fdb3db05bb406c81d6ae1bc2fa3",
+   "bytes": 21692,
+   "file": "defective_891f07da8850.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/50e6a99b-97a6-4f91-bb0d-b82e11e3f482___NREC_B.Spot 9195.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::88.0",
+   "split": "train",
+   "sha256": "7115b8249dfe08fa5ea7d0e27171559c22cc8d2afb8b62d7fa3ca6688c69531d",
+   "bytes": 21317,
+   "file": "defective_7115b8249dfe.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/7642e377-d6af-4092-ae84-a1fa10a7f1e1___NREC_B.Spot 1914.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::32.0",
+   "split": "train",
+   "sha256": "04d015769adfebf8cf9a9e3fad23c1ceb81af40d82daa237ac11b1cdb98f5dd3",
+   "bytes": 21573,
+   "file": "defective_04d015769adf.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/35a552c8-feba-4b4a-9aee-3833e8b1daea___NREC_B.Spot 9200.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::89.0",
+   "split": "val",
+   "sha256": "4169c2e70bd32eaeda11e317edb15908cf74b8c60a13495be19a2dbfc2c3d19b",
+   "bytes": 18817,
+   "file": "defective_4169c2e70bd3.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/bd493982-5fe3-4851-b4d3-1e9e962f1d70___NREC_B.Spot 1876.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::23.0",
+   "split": "val",
+   "sha256": "9eebefd6b66400956fd38f0797c644fc3df626c33158f04cba1cd5e72d2c5527",
+   "bytes": 16140,
+   "file": "defective_9eebefd6b664.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/4c2444b0-9bf1-4672-a118-dbde778fdab0___JR_B.Spot 8937.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_46.0",
+   "split": "val",
+   "sha256": "c76fb636c27415cbe9589dc71f9060ed8ceb9a77f1216e5c0039da566cdb2599",
+   "bytes": 15935,
+   "file": "defective_c76fb636c274.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/8a76c7e0-7da2-41c0-8167-75da69445d0d___JR_B.Spot 3143.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_4.0",
+   "split": "val",
+   "sha256": "b4e51f4d7272401f0fbb7754c2d249472310bdae14c52084d31ff21ca62d1349",
+   "bytes": 12710,
+   "file": "defective_b4e51f4d7272.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/a9237458-1c43-42da-8a5a-a3ed8d76a12b___NREC_B.Spot 9093.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::63.0",
+   "split": "val",
+   "sha256": "4a5cdae009f0eb1a3998ab96e6403c0e1198286cdd7ccf24ceb4115be7845dc5",
+   "bytes": 17721,
+   "file": "defective_4a5cdae009f0.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/1cb295da-e568-4168-a29c-48ab980f3772___NREC_B.Spot 9250.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::102.0",
+   "split": "val",
+   "sha256": "4526957cb8add4ba829d1061b0e9f58059dfbb1a6ddf9660c622ec0e9dd7de5b",
+   "bytes": 17677,
+   "file": "defective_4526957cb8ad.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/cbb8c960-5659-4bf1-b75e-f5b2e65b7c0b___NREC_B.Spot 9074.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::58.0",
+   "split": "val",
+   "sha256": "0020f0a0f8f3bf5ea07f77beb14f94b50e016ec0967ae886af0a05116aba85cb",
+   "bytes": 18960,
+   "file": "defective_0020f0a0f8f3.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/3fdbfdf3-ae31-49eb-8012-04cb4d3fc051___NREC_B.Spot 1973.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::47.0",
+   "split": "val",
+   "sha256": "d5cbf5f3ff932c0a0c48310f21db2cda249bc007b5a95c23645947037de5db76",
+   "bytes": 19036,
+   "file": "defective_d5cbf5f3ff93.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/c253505d-237e-4548-a4c5-dd30c6661668___NREC_B.Spot 9151.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::77.0",
+   "split": "val",
+   "sha256": "7d5e9fa7350dc06864ddca73418100450b6ab8216af3319020da653650254ed8",
+   "bytes": 19450,
+   "file": "defective_7d5e9fa7350d.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/176a9f0a-b815-4e4d-88d4-0960610f723b___NREC_B.Spot 1820.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::9.0",
+   "split": "val",
+   "sha256": "cf7b28a0ddc3b609263b6a8e9192e125b25d758ec069711c5cc11bd94642b2ed",
+   "bytes": 19835,
+   "file": "defective_cf7b28a0ddc3.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/b84f038e-0823-4ed9-a96e-47bb8e628dd0___JR_B.Spot 3309.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_18.0",
+   "split": "val",
+   "sha256": "7ce349c74288b50999586effe39ad7c43181ee6981498d0f6f93a7c55e8a29d7",
+   "bytes": 18932,
+   "file": "defective_7ce349c74288.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/2c4a898a-9812-423b-bd8a-419a09699270___JR_B.Spot 8853.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_33.0",
+   "split": "val",
+   "sha256": "9514cf9e3006681a2647dc0627a1e89022c0db9dd894ad976d3c9b3a3d6c21b8",
+   "bytes": 17658,
+   "file": "defective_9514cf9e3006.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/22fff6df-23e0-4160-b9d8-166168d03147___NREC_B.Spot 9117.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::69.0",
+   "split": "val",
+   "sha256": "d777cf8eb2dac00f494fe163065e6348843ea463ddc711e711ec4b7652fd0f32",
+   "bytes": 18535,
+   "file": "defective_d777cf8eb2da.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/8e0378a5-e4c7-406a-bc7d-b3844a7b8811___JR_B.Spot 8868.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_35.0",
+   "split": "val",
+   "sha256": "aa2bf6f033c05a407ade78dcd8cd9daf674a009a524584469b308fad3baae981",
+   "bytes": 17512,
+   "file": "defective_aa2bf6f033c0.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/67b4af5b-0ca1-4e11-a7c1-179b4defa8fc___JR_B.Spot 8965.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::JR_51.0",
+   "split": "val",
+   "sha256": "173974b9f2fa16828e849b864d8e00ec6df3cc43c144176244f9b9950043e9c4",
+   "bytes": 13488,
+   "file": "defective_173974b9f2fa.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/42ec2c4f-8cb7-47b2-ba27-0950b0b18395___NREC_B.Spot 9143.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::75.0",
+   "split": "val",
+   "sha256": "1f8f5d80384dcbf8f12e2781ecd65528935184d262aee70c833eded209173fcd",
+   "bytes": 21283,
+   "file": "defective_1f8f5d80384d.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/785a6edb-1d68-4fce-aa9f-2c8dbed92044___NREC_B.Spot 1822.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::10.0",
+   "split": "val",
+   "sha256": "268ffa18519e1d4bbb82f646fc225b832c945e81d7741be780d558c6279eb1f6",
+   "bytes": 17681,
+   "file": "defective_268ffa18519e.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/58797902-c466-4226-b913-dcd09c9e026f___NREC_B.Spot 1844.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::15.0",
+   "split": "val",
+   "sha256": "18d681479741c5abdfd84535917a1c8d85f1b6b238fada94393d8324af49d53d",
+   "bytes": 19375,
+   "file": "defective_18d681479741.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/51227dc9-baed-4d63-92ec-70f3361b480b___NREC_B.Spot 9161.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::80.0",
+   "split": "val",
+   "sha256": "2256291ed2090a7a4638ef3f7202f41d44138058948b6a9ea50cc65f2922b9e6",
+   "bytes": 14111,
+   "file": "defective_2256291ed209.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/e91bd240-ee50-4ec3-aeff-a8e760a94fbe___NREC_B.Spot 1809.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::6.0",
+   "split": "val",
+   "sha256": "4690dcc50641402c82a1f5107dfce9a6ebf110b816ef618a428b10006cae195d",
+   "bytes": 19864,
+   "file": "defective_4690dcc50641.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/9a1c088a-e800-4de1-bf37-c41fcdd14905___NREC_B.Spot 1950.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::41.0",
+   "split": "val",
+   "sha256": "344b2a57c2133dfa3a75e07c7e3db3d4406d5f4ad6aadc693ea8518404b569d3",
+   "bytes": 20715,
+   "file": "defective_344b2a57c213.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/f815ab23-815d-4e3a-8ebf-47d9084645cc___NREC_B.Spot 1869.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::21.0",
+   "split": "val",
+   "sha256": "fc5dbe2d78d19e31e734f0963eabd57335a6f940846d9a5e102b42cdc2b7ac04",
+   "bytes": 21678,
+   "file": "defective_fc5dbe2d78d1.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/9ef2ed30-14d6-4711-92b3-9a9fbf435c9f___NREC_B.Spot 9049.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::52.0",
+   "split": "val",
+   "sha256": "e11003cf4f691042f15917d6605cfc8f0a06121ab19f78cb47244970fdecb5a2",
+   "bytes": 16710,
+   "file": "defective_e11003cf4f69.jpg"
+  },
+  {
+   "path": "raw/color/Pepper,_bell___Bacterial_spot/e1a8a7b1-5e9a-4da0-a894-9d83821b0d01___NREC_B.Spot 9170.JPG",
+   "label": "defective",
+   "leaf": "Pepper,_bell___Bacterial_spot:::82.0",
+   "split": "val",
+   "sha256": "ebb9ce2419232ff15130bbece32ccaec81648a2722dd75890ce5d98d5f914e7b",
+   "bytes": 18164,
+   "file": "defective_ebb9ce241923.jpg"
+  }
+ ]
+}
